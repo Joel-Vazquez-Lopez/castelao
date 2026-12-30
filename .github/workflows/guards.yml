@@ -1,0 +1,13 @@
+name: guards
+on: [push, pull_request]
+jobs:
+  guards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: No files over 5 MB (weights and data stay out of git)
+        run: |
+          big=$(git ls-files -z | xargs -0 -I{} find {} -type f -size +5M)
+          if [ -n "$big" ]; then echo "Files over 5 MB:"; echo "$big"; exit 1; fi
+      - name: No Retranca canary in the repo
+        run: scripts/check_canary.sh .

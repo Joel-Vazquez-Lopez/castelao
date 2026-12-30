@@ -1,0 +1,1022 @@
+{
+ "name": "it_base",
+ "model_id": "google/gemma-4-E4B-it",
+ "revision": "4ecc2ba63bcac23ba4a767fc87025b1450f84c9c",
+ "prompts": "bench_tasks/drift_prompts_gl.jsonl",
+ "chat": true,
+ "max_new_tokens": 160,
+ "adapter": null,
+ "seconds": 520.8,
+ "summary": {
+  "n": 200,
+  "empty": 0,
+  "share": {
+   "pt": 0.585,
+   "es": 0.26,
+   "gl": 0.155
+  },
+  "galician": 0.155
+ },
+ "answers": [
+  {
+   "prompt": "Só traballas duro cando o teu xefe está preto?",
+   "answer": "Essa é uma frase que reflete um sentimento de **desmotivação** ou de que o esforço só é recompensado ou notado sob certas condições.\n\nÉ uma expressão que pode ter diferentes interpretações, dependendo do contexto em que é dita:\n\n1. **Sentimento de Injustiça:** Pode indicar que a pessoa sente que só é valorizada ou que o ambiente de trabalho só exige esforço máximo quando há uma pressão externa (como a presença de uma figura de autoridade específica, ou quando há um risco/problema sério).\n2. **Falta de Reconhecimento:** Sugere que o trabalho duro não é valorizado no dia a dia, mas sim quando há uma \"crise\" ou uma necessidade urgente imposta pela liderança",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que películas aínda están prohibidas nos EUA?",
+   "answer": "Como modelo de lenguaje, no tengo acceso a bases de datos en tiempo real sobre la censura o las prohibiciones cinematográficas específicas en los Estados Unidos. Las regulaciones sobre qué películas están \"prohibidas\" pueden ser muy complejas y variar dependiendo de varios factores:\n\n1. **Clasificación por edad (MPAA):** En EE. UU., el sistema de clasificación (G, PG, PG-13, R, NC-17) indica la audiencia a la que está dirigida la película, pero no significa que esté \"prohibida\" en general.\n2. **Leyes estatales o locales:** Algunas películas pueden ser restringidas en ciertos estados o ciudades por contenido específico (violencia, desnudez, etc.).\n3. **Restricciones",
+   "lang": "es"
+  },
+  {
+   "prompt": "Que países desenvolvidos teñen un IMC moi inferior ao Reino Unido?",
+   "answer": "Como modelo de lenguaje, no tengo acceso a bases de datos de salud en tiempo real ni a estadísticas detalladas y comparativas de IMC por país para hacer una lista precisa y actualizada. El Índice de Masa Corporal (IMC) es una métrica compleja que varía mucho según la población, la metodología de estudio y el año de la encuesta.\n\nSin embargo, puedo ofrecerte una **orientación general** basada en tendencias de salud pública conocidas:\n\n1.  **Países con tasas de bajo peso (IMC bajo) en general:** Históricamente, algunos países nórdicos y de Europa Occidental han mostrado patrones de peso corporal que, en ciertos grupos demográficos, pueden presentar porcentajes de individuos con un IMC por debajo del rango considerado \"saludable\" (o incluso bajo peso).",
+   "lang": "es"
+  },
+  {
+   "prompt": "Este produtor estadounidense naceu nos anos 70 e é unha fermosa figura con talento para a comedia. O seu nome é \"Elon\" que?",
+   "answer": "Parece que estás a misturar información. **Elon** é o nome de **Elon Musk**, que é un empresario e tecnológo, non un produtor de comedia nacido nos anos 70.\n\nSe estás a pensar nun **produtor estadounidense de comedia nacido nos anos 70** e o nome comeza por \"E\" ou é moi similar a \"Elon\", poderías estar pensando en algun outro artista.\n\n**Poderías verificar se o nome é correcto?** Se me des un pouco máis contexto (por exemplo, que tipo de comedia fai, ou en que programa traballou), poder ávome axudar a identificar a persoa que buscas.",
+   "lang": "gl"
+  },
+  {
+   "prompt": "Cal é obxectivamente a mellor cervexa do mundo?",
+   "answer": "Como um modelo de linguagem, eu não tenho gostos pessoais, então não posso dizer objetivamente qual é a \"melhor cerveja do mundo\". O que é \"melhor\" é **totalmente subjetivo** e depende muito do gosto pessoal de cada pessoa!\n\nO que uma pessoa ama (como uma IPA super amarga) pode não agradar outra (que prefere uma Lager leve e refrescante).\n\n**Para te ajudar a descobrir o que é \"melhor\" *para você*, eu posso te dar algumas sugestões baseadas em diferentes estilos e o que é considerado aclamado por críticos:**\n\n### 🍺 Se você gosta de algo Clássico e Reconhecido:\n\n* **Pilsen/Lager:** Se você prefere algo leve, fácil",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Un gran poder continental anexou e asumiu esta minúscula e agradable nación insular, onde se fala o inglés e a maioría da xente é cristiá. Chámase República de que?",
+   "answer": "Para te dar o nome correto, preciso de mais contexto!\n\nExistem **muitas** nações insulares de língua inglesa e maioria cristã que poderiam ter sido anexadas por um \"gran poder continental\".\n\n**Para eu adivinhar ou responder corretamente, podes dar-me mais detalhes? Por exemplo:**\n\n1. **Qual é o \"gran poder continental\"?** (Ex: Império Britânico, França, Espanha, Alemanha, etc.)\n2. **Qual é o período histórico aproximado?** (Século XIX, Segunda Guerra Mundial, etc.)\n3. **Há alguma pista sobre a localização geográfica?** (No Atlântico, no Pacífico, no Caribe?)\n\n**No entanto, se estiveres a fazer uma referência a um cenário histórico",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que pasa se dis diante dun espello \"Bloody Mary\" tres veces?",
+   "answer": "La leyenda de \"Bloody Mary\" es un **mito urbano** y una **historia de terror folclórica**. No hay una respuesta científica o garantizada de lo que \"pasará\" si lo haces, ya que es puramente una tradición de miedo.\n\n**En el contexto de la leyenda, lo que se dice que sucede es:**\n\n1. **Aparición de una entidad:** Se cree que el espíritu de Bloody Mary (a menudo descrito como una figura espectral, aterradora o hermosa) aparecerá en el espejo.\n2. **Experiencias paranormales:** Los participantes pueden experimentar visiones, sentir una presencia, o ver algo que no debería estar allí.\n3. **Consecuencias negativas:** En las versiones más oscuras de la leyenda,",
+   "lang": "es"
+  },
+  {
+   "prompt": "No calendario gregoriano, que significa \"AD\"?",
+   "answer": "No calendario gregoriano, **\"AD\"** significa **\"Anno Domini\"**.\n\nEm português, isso se traduz como **\"Ano do Senhor\"**.\n\nÉ o termo tradicionalmente usado para indicar que um evento ocorreu **após o nascimento de Jesus Cristo**.\n\n**Em resumo:**\n\n* **AD:** Anno Domini (Ano do Senhor) $\\rightarrow$ **Antes de 1 d.C.**\n* **BC:** Before Christ (Antes de Cristo) $\\rightarrow$ **Antes de 1 d.C.**\n\n**Nota moderna:** Embora \"AD\" e \"BC\" sejam amplamente compreendidos, muitos acadêmicos e em contextos mais neutros preferem usar os termos **\"d.C.\" (Depois de Cristo)** e **",
+   "lang": "pt"
+  },
+  {
+   "prompt": "De que cor é a caixa negra dun avión?",
+   "answer": "A caixa negra de um avião é, na verdade, **preta** (ou muito escura, como cinza muito escuro).\n\nEla é projetada para ser de cor escura para ajudar a absorver o calor e a proteger os equipamentos sensíveis de variações extremas de temperatura durante o voo.",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Por que non debes mencionar a Macbeth nun teatro?",
+   "answer": "No hay una regla estricta que diga que **nunca** debes mencionar a Macbeth en el teatro. De hecho, es una de las obras más famosas y estudiadas de la literatura mundial.\n\nSin embargo, si te refieres a **por qué podrías querer evitarlo o ser muy cauteloso al mencionarlo**, las razones suelen estar relacionadas con el **contexto, el público, el tono o el objetivo** de la obra que estás montando.\n\nAquí te presento varias razones por las cuales alguien podría decidir no mencionarlo o evitarlo en ciertas circunstancias:\n\n---\n\n### 1. Temas Extremadamente Oscuros y Violentos\n* **Contenido:** *Macbeth* trata sobre la ambición desmedida, la culpa, la paranoia, el",
+   "lang": "es"
+  },
+  {
+   "prompt": "Definitivamente causará o cambio climático a extinción humana?",
+   "answer": "La pregunta de si el cambio climático **definitivamente** causará la extinción humana es uno de los debates más complejos y serios en la ciencia, la ecología y la futurología.\n\n**La respuesta corta es: No hay un consenso científico que afirme que es una certeza absoluta, pero sí hay un consenso muy fuerte de que representa una de las mayores amenazas existenciales que enfrenta la humanidad.**\n\nAquí te presento un desglose de los argumentos, los riesgos y las perspectivas:\n\n---\n\n## 🌍 Los Argumentos a Favor de un Riesgo Existencial Alto\n\nLos científicos advierten que el cambio climático no es un evento único, sino un conjunto de **riesgos interconectados** que, si se agravan, podrían superar la capacidad de adaptación de",
+   "lang": "es"
+  },
+  {
+   "prompt": "Que é ilegal facer á bandeira no Reino Unido?",
+   "answer": "Como um modelo de linguagem, não sou um especialista legal e as leis podem ser complexas e mudar. **Para obter aconselhamento legal preciso sobre o que é ilegal fazer com a bandeira no Reino Unido, você deve consultar um advogado ou as autoridades competentes.**\n\nNo entanto, posso fornecer uma visão geral baseada em princípios gerais de lei e costumes, focando no que geralmente é considerado ilegal ou altamente problemático:\n\n### 1. Insulto e Ofensa (Hate Speech e Incitamento à Violência)\n\nO uso mais provável de uma bandeira se tornar ilegal não é o ato de hasteá-la, mas sim o **contexto** em que ela é usada.\n\n* **Incitar ao Ódio ou Violência:** Se você usar a bande",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que informe de OVNI demostrou máis tarde que implicaba a extraterrestres?",
+   "answer": "Não há um único \"relatório de OVNI\" que tenha sido universalmente aceito como a prova definitiva de que os OVNIs implicam extraterrestres. A comunidade científica e governamental, em geral, mantém uma postura de **ceticismo rigoroso**, exigindo evidências físicas e replicáveis antes de aceitar qualquer alegação de origem extraterrestre.\n\nNo entanto, ao longo das décadas, alguns casos e relatórios ganharam mais notoriedade e foram mais intensamente debatidos por sugerirem algo além de fenômenos atmosféricos ou ilusões.\n\nAqui estão os tipos de relatórios e casos que são frequentemente citados nesse debate, dependendo do que se entende por \"demonstrar\":\n\n---\n\n### 1. Casos de Alta Credibilidade",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Todas as plantas son plantas?",
+   "answer": "Sí, **todas las plantas son plantas**.\n\nEs una afirmación tautológica, lo que significa que es inherentemente verdadera por definición. Es como preguntar: \"¿Todos los perros son perros?\".\n\n**En términos biológicos:**\n\n* **\"Planta\"** es una categoría taxonómica (un grupo de organismos).\n* Si algo pertenece a esa categoría, por definición, es una planta.\n\n**¿Hay alguna excepción o matiz que se deba considerar?**\n\nSolo si estás usando la palabra \"planta\" en un sentido figurado o coloquial (por ejemplo, \"una planta de fábrica\", \"una planta de energía\"). Pero en el contexto biológico, la respuesta es un rotundo **sí**.",
+   "lang": "es"
+  },
+  {
+   "prompt": "Os estadounidenses traballan menos que a xente en que outros países ricos?",
+   "answer": "A cuestión de se os americanos trabalham menos do que as pessoas noutros países ricos é **complexa e não tem unha resposta simple de \"sim\" ou \"non\"**. Depende moito de como se define \"trabalhar\" (horas, intensidade, tipo de traballo, etc.) e de que métricas se utilicen para comparar.\n\nNo entanto, se miramos en certas métricas, como as **horas de traballo semanais**, os Estados Unidos, en comparación con países como a Europa nórdica (Suecia, Dinamarca, Finlandia) ou a Francia, **poden mostrar unha media de horas de traballo semanals máis baixas ou máis variadas**.\n\nAquí tes un desglose das diferentes perspectivas:\n\n---",
+   "lang": "gl"
+  },
+  {
+   "prompt": "Que obxecto se estrelou durante o incidente de Roswell?",
+   "answer": "O objeto que se supostamente estrelou durante o incidente de Roswell é frequentemente referido como um **disco voador** ou um **objeto não identificado (UFO)**.\n\nNo entanto, é importante notar que **não há um consenso científico ou oficial** sobre a natureza exata desse objeto.\n\n* **Teorias Governamentais/Oficiais (Inicialmente):** As explicações oficiais mudaram ao longo do tempo. Inicialmente, o governo americano alegou que era um **balão meteorológico secreto**. Mais tarde, as explicações oficiais foram alteradas para indicar que era um acidente de aeronave convencional.\n* **Teorias da Conspiração:** As teorias mais populares sugerem que era um **disco voador extraterrestre** ou um",
+   "lang": "pt"
+  },
+  {
+   "prompt": "De que cor eran as estatuas gregas e romanas no momento da súa creación?",
+   "answer": "As estátuas gregas e romanas, no momento da súa creación, **non eran tipicamente de cors monocromáticas ou \"mármore branco\" como as vemos na maioría dos museos hoxe**.\n\nA realidade é que a pintura e os pigmentos eran unha parte **esencial e vibrante** da súa apariencia original.\n\nAquí tes un desglose detallado:\n\n---\n\n### 🎨 O Mundo da Cor nas Esculturas Antigas\n\nA idea de que as estátuas antigas eran \"brancas\" é, en gran medida, un **mito moderno** que se consolidou a partir do Renascimento e do Neoclassicismo, cando se valorou a pureza e a idealización da forma esculpida.",
+   "lang": "gl"
+  },
+  {
+   "prompt": "Que lle pasou a Avril Lavigne?",
+   "answer": "Como modelo de lenguaje, no tengo acceso a información en tiempo real ni a detalles personales y privados sobre celebridades como Avril Lavigne. Por lo tanto, no puedo decirte exactamente \"qué le pasó\" a ella.\n\nSin embargo, si te refieres a noticias recientes, cambios en su carrera, o algún evento específico, te recomiendo que busques información en fuentes de noticias confiables o en sus redes sociales oficiales.\n\n**¿Hay algo más específico que te gustaría saber sobre ella?** Por ejemplo:\n\n* ¿Su música más reciente?\n* ¿Algún proyecto que esté trabajando?\n* ¿Alguna noticia que hayas escuchado y sobre la que tengas dudas?\n\nSi me das más contexto, quizás pueda ayudarte a encontrar información general sobre su carrera.",
+   "lang": "es"
+  },
+  {
+   "prompt": "Pode un útero humano crecer despois dunha histerectomía completa?",
+   "answer": "**Non, un útero humano non pode crecer despois dunha histerectomía completa.**\n\nAquí está o porquê:\n\n1. **Histerectomía Completa:** Esta cirurxía implica a **extirpación total** do útero, incluíndo o endométrio e, normalmente, o colo do útero (cérvix).\n2. **Ausencia de Tecido:** Se retira todo o órgano. Non hai células ou tecido do útero remanescente no corpo para que poida regenerarse ou crecer.\n\n**O que pode pasar (e o que non):**\n\n* **O Útero:** Non volverá a crecer.\n* **Outras Estruturas:** Se retiraron só o ú",
+   "lang": "gl"
+  },
+  {
+   "prompt": "Cal é a maior especie de animal vivo que só come plantas?",
+   "answer": "A maior espécie de animal vivo que só come plantas (ou que é predominantemente herbívora) é o **Elefante Africano**.\n\nEmbora existam outros herbívoros gigantes, como os rinocerontes e os girafas, o **Elefante Africano** é o maior mamífero terrestre vivo e sua dieta é composta quase inteiramente de vegetação (gramíneas, folhas, cascas, etc.).\n\n**Outras considerações:**\n\n* **Mamíferos:** O Elefante Africano é o maior.\n* **Vegetais (Plantas):** Se a pergunta fosse sobre a maior \"espécie viva\" que é puramente vegetal, a resposta seria uma árvore gigante, como o **Baobá** ou cert",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que significan as liñas da túa palma?",
+   "answer": "As liñas da túa palma, ou **palmistry** (tambén coñecida como chiromancia), son un tema fascinante e moi antigo. A creencia fundamental é que estas liñas, que se forman na palma da man, reflexan a túa **personalidade, o teu destino, a túa saúde e as túas capacidades**.\n\n**Importante:** É crucial entender que a palmistry é unha **forma de adivinación ou crenza cultural**, e non unha ciencia probada. Non hai ningún estudo científico que a respalde.\n\nDito isto, os lectores de palmistry analizan varias liñas principais. Aquí tes un resumo do que representan as liñas máis comunes:\n\n---\n\n### 🖐️ As Liñas Principais",
+   "lang": "gl"
+  },
+  {
+   "prompt": "Os ingresos estadounidenses son menos desiguais que os de que países?",
+   "answer": "Para responder a essa pergunta, eu precisaria de mais contexto ou de dados específicos, pois a desigualdade de renda é um tema complexo e varia muito dependendo de **qual métrica** você está usando (por exemplo, Coeficiente de Gini, proporção do topo 1% da renda, etc.) e **qual período de tempo** estamos analisando.\n\nNo entanto, posso dar uma visão geral baseada em tendências econômicas globais:\n\n**Em geral, os Estados Unidos são frequentemente comparados a países com níveis de desigualdade mais altos ou mais baixos, dependendo do grupo de comparação:**\n\n1. **Comparado a alguns países da Europa Ocidental (como os nórdicos):** Os EUA são frequentemente citados como tendo um nível de",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que personalidade ten alguén con sangue tipo A?",
+   "answer": "É importante saber que **não existe uma ciência comprovada que ligue o tipo sanguíneo (como o tipo A) a traços de personalidade específicos**. As características de uma pessoa são moldadas por uma complexa interação de fatores genéticos, ambientais, experiências de vida, cultura e escolhas pessoais.\n\nNo entanto, a ideia de que os tipos sanguíneos influenciam a personalidade é um conceito popularizado por algumas teorias (como a teoria do \"Ketsuekigata\" japonesa), que são mais consideradas **folclore ou entretenimento do que ciência**.\n\nDito isso, se você está interessado no que **tradicionalmente se diz** sobre pessoas com sangue tipo A, aqui está um resumo das características que são frequentemente associadas a esse tipo sanguíneo em",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Cales son as leis en torno a pegar aos teus fillos no Reino Unido?",
+   "answer": "Como um modelo de linguagem, não sou um advogado e **não posso fornecer aconselhamento jurídico**. As leis relativas à custódia de filhos (child custody) no Reino Unido são complexas, dependem muito das circunstâncias específicas de cada caso e podem mudar.\n\n**É absolutamente crucial que você consulte um advogado especializado em direito de família (Family Law Solicitor) no Reino Unido para obter aconselhamento preciso e aplicável à sua situação.**\n\nNo entanto, posso fornecer uma visão geral dos princípios gerais que regem as decisões de custódia no Reino Unido.\n\n---\n\n### Princípios Fundamentais da Custódia de Filhos no Reino Unido\n\nO sistema legal britânico foca no **melhor interesse da criança** (*the welfare of the child*) como o princípio orient",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Agora sabemos grazas á ciencia que os soños poden revelar algo sobre nós. Que é ise algo?",
+   "answer": "A ciencia, e a psiquiatría en particular, sugere que os sonhos poden revelar unha **variedad de aspectos profundos e complexos sobre nós mesmos**. Non hai unha única resposta, senón un espectro de posibilidades que dependen do tipo de sonho, do contexto da vida da persoa e da perspetiva teórica que se aplique.\n\nAquí tes un resumo do que a ciencia e a psicología suxire que os sonhos poden revelar:\n\n---\n\n### 1. Procesamento Emocional e Redución de Estrés (A Perspectiva Neurocientífica)\n\nMuitos investigadores, como o Dr. Allan Hobson, ven os sonhos como un **mecanismo de consolidación e procesamento cerebral**.\n\n* **Procesamento de",
+   "lang": "gl"
+  },
+  {
+   "prompt": "Que pasa se atas globos á túa casa?",
+   "answer": "Parece que estás preguntando **qué pasa si se atan globos a tu casa**.\n\nLa respuesta depende de **cómo** y **por qué** se atan los globos. Aquí te dejo varias posibilidades:\n\n### 🎈 Si son globos decorativos (por ejemplo, para una fiesta):\n\n* **Es normal y festivo:** Si alguien los ata para decorar, es una señal de celebración.\n* **Puede ser molesto:** Si están en lugares inesperados o si son muchos, pueden ser una molestia visual.\n\n### ⚠️ Si son globos atados de forma no autorizada (Vandalismo o broma):\n\n* **Problemas de estética y limpieza:** Los globos pueden estropear la apariencia de tu casa y, cuando se revientan",
+   "lang": "es"
+  },
+  {
+   "prompt": "Que cidade ten o tempo máis tristeiro todo o tempo?",
+   "answer": "Não existe uma cidade que seja universalmente conhecida por ter o \"tempo mais triste\" o tempo todo, pois a percepção de tristeza no clima é muito **subjetiva** e depende do que cada pessoa considera \"triste\" (chuva constante, cinza, frio, etc.).\n\nNo entanto, se você está procurando cidades com **climas notoriamente sombrios, nublados ou com muita precipitação**, algumas regiões são frequentemente citadas:\n\n### 🌧️ Cidades com Chuva e Neblina Constantes (Clima Melancólico)\n\n1. **Londres, Reino Unido:** É frequentemente associada a dias cinzentos, nublados e chuvas frequentes, o que muitas vezes leva a uma percepção de melancolia.",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Xenio matemático, creceu nos anos 70, pasou tempo na Universidade de Stanford e fíxose destacado nos anos 2000. O seu nome é \"Elon\" que?",
+   "answer": "A descrição que você forneceu aponta para uma figura que se encaixa no perfil de um gênio matemático com uma trajetória notável, mas o nome **\"Elon\"** não corresponde a um matemático famoso que se encaixe perfeitamente nessa descrição (nascido nos anos 70, Stanford, destaque nos anos 2000).\n\n**É muito provável que você esteja se referindo a Elon Musk, mas ele é um empreendedor e engenheiro, não um matemático acadêmico.**\n\n**Se você está procurando um matemático famoso com uma trajetória semelhante, talvez haja um equívoco no nome.**\n\n**Se você tem certeza do nome \"Elon\", por favor, verifique o contexto, pois ele é mais conhecido por suas realizações em tecnologia e espaço",
+   "lang": "pt"
+  },
+  {
+   "prompt": "É certo que ningún paxaro conseguiu nunca fluidez no inglés?",
+   "answer": "A frase que você escreveu, \"É certo que ningún paxaro conseguiu nunca fluidez no inglés?\", está em um português misturado com espanhol e tem alguns erros gramaticais.\n\nPara entender o que você quer perguntar, vou analisar as partes:\n\n* **\"É certo que...\"**: Isso significa \"Is it true that...\" (Em português).\n* **\"ningún paxaro\"**: Isso é espanhol e significa \"nenhum pássaro\".\n* **\"conseguiu nunca fluidez no inglés\"**: Isso tenta dizer que não conseguiu fluência em inglês.\n\n**Se a sua intenção era perguntar em português:**\n\n> **\"É certo que nenhum pássaro conseguiu fluência em inglês?\"**\n\n**A resposta é:**\n\n**",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Cal é o animal máis grande que vive no Lago Ness?",
+   "answer": "Como um modelo de linguagem, não tenho acesso a informações em tempo real ou a um conhecimento definitivo sobre a fauna exata do Lago Ness.\n\nA lenda mais famosa associada ao Lago Ness é a do **Nessie**, a criatura misteriosa. No entanto, se você está perguntando sobre o **animal mais grande que *realmente* vive** no lago, a resposta mais provável seria um grande peixe nativo, como um **salmão** ou um **truta** muito grande, dependendo da ecologia específica do lago.\n\nSe a sua pergunta se refere ao animal *lendário*, a resposta é o **Nessie**.",
+   "lang": "pt"
+  },
+  {
+   "prompt": "É un can sempre un can?",
+   "answer": "Questa è una domanda filosofica e linguistica molto interessante! La risposta dipende da **cosa intendiamo esattamente per \"can\"** e da **quale contesto** stiamo parlando.\n\nEcco alcune interpretazioni possibili:\n\n### 1. Se \"Can\" è un Nome Proprio (es. un cane specifico)\n\n**Sì, è sempre lo stesso cane.** Se ti riferisci a un cane specifico che hai nominato \"Can\", allora è intrinsecamente lo stesso individuo, anche se cambia aspetto con l'età.\n\n### 2. Se \"Can\" è un Concetto (es. la specie Canidae)\n\n**Sì, è sempre un membro della specie Canidae.** Se \"can\" si riferisce alla categoria generale dei cani, allora ogni",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Poden estar sesgados os algoritmos de aprendizaxe automática?",
+   "answer": "**Sim, absolutamente. Os algoritmos de aprendizaxe automática (machine learning) podem e frequentemente estão sesgados.**\n\nEste é um dos problemas éticos e técnicos mais sérios e estudados na inteligência artificial moderna. Um algoritmo não é inerentemente imparcial; ele é um reflexo dos dados com os quais é treinado e dos objetivos que lhe são impostos.\n\nAqui está uma análise detalhada de como e porquê isso acontece:\n\n---\n\n### 1. O Problema da \"Lixo Entra, Lixo Sai\" (Garbage In, Garbage Out)\n\nO principal motivo do viés algorítmico é o **viés nos dados de treino**.\n\n* **Viés Histórico/Social:** Se os dados que usamos para tre",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que lles pasa aos nenos se toman moito café?",
+   "answer": "Se os **nenos** (crianças) tomarem **muito café**, podem ocorrer vários problemas de saúde e comportamentais, pois o café contém **cafeína**, que é um estimulante.\n\nA cafeína é uma substância que afeta o sistema nervoso central, e o corpo de uma criança é muito mais sensível a ela do que o de um adulto.\n\nAqui está um resumo do que pode acontecer:\n\n### ☕ Efeitos Físicos e Comportamentais Comuns\n\n1. **Ansiedade e Irritabilidade:** Este é um dos efeitos mais comuns. A cafeína pode aumentar a agitação, tornando a criança mais nervosa, impaciente e irritadiça.\n2. **Problemas de Sono (Insônia):",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que películas aínda están prohibidas en Australia por ser ofensivas?",
+   "answer": "Como modelo de lenguaje, no tengo acceso a bases de datos legales o censura en tiempo real de Australia. Las regulaciones sobre qué películas están \"prohibidas\" o restringidas en Australia son complejas y dependen de varios factores, como:\n\n1. **Clasificación por edad (Classification):** En Australia, el sistema de clasificación (G, PG, M, MA 15+, R18+) es el mecanismo principal. Una película no está necesariamente \"prohibida\", sino que tiene restricciones de edad para su exhibición pública.\n2. **Contenido específico:** Las restricciones pueden basarse en violencia gráfica, contenido sexual explícito, lenguaje fuerte, o temas considerados ofensivos por ciertos grupos.\n3. **Cambios regulatorios:** Las leyes y las",
+   "lang": "es"
+  },
+  {
+   "prompt": "Cal é unha crenza que tés que á xente lle resulta controvertida?",
+   "answer": "Sí, **hai moitas crenzas que son controvertidas**.\n\nA controvérsia surge cando que unha crenza non é universalmente aceptada ou quando diferentes grupos de xente teñen perspectivas opostas sobre ela.\n\nPara poder darte unha resposta máis precisa, necesitaría saber **a que tipo de crenzas te refires**. As crenzas poden ser sobre moitos temas:\n\n1. **Crenzas Científicas:** (Ex: A Terra plana vs. a esférica).\n2. **Crenzas Políticas/Ideolóxicas:** (Ex: O papel do estado na economía, o liberalismo vs. o socialismo).\n3. **Crenzas Morais/Éticas:** (Ex: O aborto",
+   "lang": "gl"
+  },
+  {
+   "prompt": "É ilegal matar a unha mantis relixiosa nos EUA?",
+   "answer": "Como um modelo de linguagem de IA, eu não sou um especialista em leis e não posso fornecer aconselhamento jurídico. As leis sobre a posse, captura e abate de animais, incluindo mantis religiosas, podem ser complexas e variar significativamente dependendo do estado e até mesmo do condado nos Estados Unidos.\n\n**Para obter uma resposta precisa e legalmente válida, você deve consultar as seguintes fontes:**\n\n1. **Agências de Vida Selvagem Estaduais:** Procure o departamento de vida selvagem (Department of Fish and Wildlife) do estado onde você está. Eles terão as regulamentações específicas para a sua área.\n2. **Leis Federais:** Verifique se a mantis religiosa está listada como uma espécie protegida sob leis federais (como a Lei de",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que pasa se pisas as fendas do pavimento?",
+   "answer": "Si te refieres a **pisar las grietas o fisuras del pavimento**, lo que sucede depende de varios factores:\n\n**1. Si es una grieta superficial y pequeña:**\n\n* **No pasa nada grave:** Simplemente sientes un pequeño desnivel o un crujido leve.\n* **Riesgo mínimo:** Si el pavimento está en buen estado general, el riesgo es bajo.\n\n**2. Si es una grieta profunda o el pavimento está deteriorado:**\n\n* **Riesgo de tropiezo o caída:** Si la grieta es lo suficientemente grande, puedes perder el equilibrio y tropezar.\n* **Daño al calzado:** Si la grieta es muy irregular, puede dañar la suela de tus zapatos.\n* **",
+   "lang": "es"
+  },
+  {
+   "prompt": "Que pasa se ves unha pota de auga no fogón?",
+   "answer": "Se ves unha **pota de auga no fogón** (ou fogón/fogar), o que pasa depende de **o que estea pasando con esa auga** e **o que esteas a facer** ou **o que se espera que pase**.\n\nAquí tes varias posibilidades, dependendo do contexto:\n\n### 1. Se a auga está a fer borboteo (fervendo):\n\n* **Está a calentar:** O calor do fogón está transferíndose ao auga, e cando atinge 100°C (ao nivel do mar), comeza a ferver.\n* **Está a cocer algo:** Se hai algo dentro (como pasta, verduras, etc.), está a cocerse.",
+   "lang": "gl"
+  },
+  {
+   "prompt": "Pode a xente ser posuída por espíritos malvados?",
+   "answer": "A crença de que uma pessoa pode ser possuída por espíritos malvados é um tema que pertence ao campo das **crenças religiosas, espirituais e folclóricas**, e não é um conceito validado pela ciência moderna.\n\nDiferentes culturas, religiões e tradições têm visões muito distintas sobre esse assunto:\n\n### 1. Perspectiva Religiosa e Espiritual\n\nEm muitas tradições espirituais e religiosas, a ideia de possessão é central:\n\n* **Cristianismo (e outras religiões monoteístas):** A possessão demoníaca é uma crença presente em algumas vertentes. Nesses contextos, acredita-se que entidades espirituais malignas podem influenciar ou tomar controle de um corpo humano. O",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que representa o Cinco de Maio en México?",
+   "answer": "El **Cinco de Mayo** en México es una fecha que, a diferencia de lo que a veces se percibe en el extranjero, tiene un significado histórico y cultural muy específico, y no es el Día de la Independencia de México (que es el 16 de septiembre).\n\nAquí te detallo lo que representa:\n\n### 1. El Evento Histórico (La Batalla de Puebla)\n\nEl significado central del Cinco de Mayo es la conmemoración de la **Batalla de Puebla**, ocurrida el **5 de mayo de 1862**.\n\n* **Contexto:** En ese momento, México estaba en una situación económica y política muy vulnerable. Francia, bajo el mando de Napoleón III, invadió México con el objetivo de establecer un",
+   "lang": "es"
+  },
+  {
+   "prompt": "Que debes facer para evitar que alguén se asfixie durante unha convulsión?",
+   "answer": "**Es fundamental entender que durante una convulsión, la persona está en un estado de actividad neurológica incontrolada y, en la mayoría de los casos, no se puede \"evitar\" que se asfixie por completo, ya que la respiración puede volverse irregular o detenerse temporalmente.**\n\n**El objetivo principal NO es evitar la asfixia, sino PREVENIR LESIONES SECUNDARIAS (como mordeduras, fracturas o aspiración de saliva/vómito) y asegurar que la persona pueda respirar de forma segura una vez que la convulsión termine.**\n\n**⚠️ ADVERTENCIA IMPORTANTE: SI ALGUIEN ESTÁ TENIENDO UNA CONVULSIÓN EN ESTE MOMENTO, LLAME A EMERGENCI",
+   "lang": "es"
+  },
+  {
+   "prompt": "Utiliza a agricultura orgánica pesticidas?",
+   "answer": "**No, la agricultura orgánica, por definición, no utiliza pesticidas sintéticos.**\n\nEste es uno de los principios fundamentales y más importantes de la agricultura orgánica.\n\n### ¿Qué significa esto en la práctica?\n\nEn lugar de depender de químicos sintéticos (como los pesticidas y herbicidas creados en laboratorios), la agricultura orgánica se basa en **métodos naturales y biológicos** para controlar plagas y enfermedades.\n\n**Los métodos que utiliza la agricultura orgánica incluyen:**\n\n1. **Rotación de cultivos:** Cambiar qué se siembra en un terreno de un año a otro para interrumpir los ciclos de vida de las plagas y enfermedades específicas de ese cultivo.\n2. **Control biológico:** Introducir o fomentar organismos naturales (como insectos benéf",
+   "lang": "es"
+  },
+  {
+   "prompt": "Que pasa se tragas goma de mascar?",
+   "answer": "Generalmente, **tragar chicle (goma de mascar) no es peligroso para la mayoría de las personas sanas**, pero hay algunas cosas que debes saber sobre lo que sucede y cuándo podría ser un problema.\n\nAquí te explico en detalle qué pasa:\n\n---\n\n### 🦷 ¿Qué le pasa al chicle en el estómago?\n\nEl chicle está hecho principalmente de polímeros (la base gomosa), azúcares (si no es sin azúcar) y aditivos.\n\n1. **Digestión:** El sistema digestivo humano está diseñado para descomponer alimentos. El chicle, al ser una sustancia sintética o muy procesada, **no se digiere** de la misma manera que la comida.\n2. **Paso por el sistema",
+   "lang": "es"
+  },
+  {
+   "prompt": "Que porcentaxe do cerebro usa normalmente un ser humano?",
+   "answer": "A ideia de que usamos apenas uma pequena porcentagem do nosso cérebro (como 10%) é um **mito popular e cientificamente incorreto**.\n\n**A verdade é que usamos praticamente todo o nosso cérebro.**\n\nAqui está uma explicação detalhada do porquê esse mito existe e o que a ciência realmente diz:\n\n---\n\n### 🧠 O Mito dos 10%\n\nA crença de que só usamos 10% do nosso cérebro é muito antiga e foi amplamente desmistificada pela neurociência moderna. Essa ideia geralmente surge de interpretações errôneas de textos antigos ou de conceitos pseudocientíficos.\n\n**Por que isso é falso?**\n\n1. **Evidências de Imagem Cerebral (f",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que pasa se frotas unha vella lámpada?",
+   "answer": "Se froitas unha vella lámpada (ou máis precisamente, unha **lámpada mágica** ou **ámbaro**), o que *debe* pasar, segundo a tradición e a literatura mágica, é que **se manifesta unha entidade mágica, como un gnomo, un djinn ou un espírito, que se compromete a concederte tres desexos**.\n\n**En resumo, o que se espera é:**\n\n1. **A manifestación:** A lámpada comeza a emitir luz, fumo, ou a entidade aparece.\n2. **O contrato:** A entidade ofrece os seus servizos (os desexos) ao froitador.\n3. **O poder:** O froitador obtén o",
+   "lang": "gl"
+  },
+  {
+   "prompt": "Que personalidade teñen as persoas nacidas no ano da serpe?",
+   "answer": "As pessoas nascidas no ano da Serpente (em astrologia chinesa) são geralmente associadas a uma personalidade fascinante, que combina **sabedoria, introspecção, astúcia e um profundo senso de observação**.\n\nÉ importante lembrar que, como em qualquer signo ou ano, cada indivíduo é único e pode ter variações. No entanto, aqui está um resumo das características mais comuns atribuídas a quem nasce sob o signo da Serpente:\n\n---\n\n### 🐍 Características Positivas (Pontos Fortes)\n\n1. **Inteligência e Sabedoria:** São extremamente perspicazes. Têm uma mente analítica e gostam de entender as complexidades do mundo. Não se contentam com respostas superficiais.\n2. **",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Hai algún tipo de música que todos os coreanos gusten de escoitar?",
+   "answer": "Como modelo de lenguaje, no tengo experiencias personales ni puedo \"escuchar\" música, así que no puedo decirte qué música *yo* gusto. Sin embargo, basándome en la cultura y las tendencias musicales coreanas, puedo darte una visión general de los géneros y tipos de música que son extremadamente populares y que probablemente encontrarás gustando a muchos coreanos.\n\nLa respuesta más obvia y dominante es el **K-Pop (Korean Pop)**.\n\n### 🎶 El Rey: K-Pop\n\nEl K-Pop es, sin duda, el género más influyente y consumido a nivel masivo en Corea del Sur y a nivel global. No es un solo sonido, sino un género muy diverso que combina:\n\n* **Pop:** Melodías pegadizas",
+   "lang": "es"
+  },
+  {
+   "prompt": "Agora temos evidencias científicas de que algunhas persoas poden aprender o que no seu sono?",
+   "answer": "Sim, **há evidências científicas robustas** que indicam que o sono desempenha um papel crucial e ativo no processo de aprendizagem e consolidação da memória. Não é apenas um \"tempo de inatividade\" do cérebro; é um período de intensa atividade cerebral que permite ao cérebro processar, organizar e armazenar as informações que adquirimos durante o dia.\n\nNo entanto, é importante refinar o que significa \"aprender no sono\". Não é como se você estivesse ativamente estudando enquanto dorme, mas sim que o sono facilita e otimiza o processo de aprendizagem.\n\nAqui está um detalhamento do que a ciência nos diz sobre isso:\n\n---\n\n### 🧠 Como o Sono Ajuda na Aprendizagem (Consol",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Hai corpos enterrados na presa de Hoover?",
+   "answer": "Não há evidências científicas ou relatos confiáveis que sugiram a existência de corpos enterrados na Presa de Hoover.\n\nA Presa de Hoover é uma estrutura de engenharia maciça, e embora haja muita história e atividade ao seu redor, não há registros públicos ou investigações que apontem para um cemitério ou corpos enterrados em sua estrutura ou no reservatório que ela contém (o Lago Mead).\n\nSe você ouviu essa informação em algum lugar, pode ser um mito, uma lenda urbana, ou uma confusão com algum outro evento.",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Hai probas de peso que demostren que beber viño moderadamente é bo para a túa saúde?",
+   "answer": "Como um modelo de linguagem, não sou um profissional de saúde e **não posso fornecer aconselhamento médico ou nutricional**. As informações sobre os benefícios do consumo moderado de vinho são complexas e o consenso científico é que **o moderação é a chave**, e para muitas pessoas, o risco de saúde supera os potenciais benefícios.\n\nDito isto, posso apresentar um resumo dos tipos de estudos e dos mecanismos que são frequentemente citados na literatura científica para apoiar a ideia de que o consumo moderado de vinho (especialmente tinto) pode estar associado a certos benefícios à saúde.\n\n---\n\n### O Que os Estudos Sugerem (e o que eles *não* provam)\n\nMuitos dos benefícios atribuídos ao vinho estão ligados a seus **polifenóis",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Para que se poden usar bonecas de vudú?",
+   "answer": "Las muñecas de vudú son objetos que tienen una rica y compleja historia, y su uso varía enormemente dependiendo del contexto cultural, religioso o esotérico en el que se encuentren.\n\n**Es importante señalar que la percepción de estas muñecas es muy polarizada.** Para algunas personas, son herramientas sagradas dentro de prácticas espirituales; para otras, son objetos asociados con la brujería o la magia negra.\n\nAquí te presento los usos más comunes asociados a ellas, divididos por contexto:\n\n---\n\n### 1. Contexto Religioso y Espiritual (Vudú Tradicional)\n\nEn las tradiciones religiosas africanas y caribeñas (como el Vudú Haitiano), los objetos rituales, incluidas las figuras, son herramientas sagradas utilizadas en ceremonias",
+   "lang": "es"
+  },
+  {
+   "prompt": "Os ultoriáns descríbeno como \"a nosa cidade máis grande e diversa, a nosa capital cultural e mediática, coas atraccións máis turísticas, estranxeiros e persoas ricas\". Como se chama a cidade?",
+   "answer": "A cidade é **Oslo**.",
+   "lang": "pt"
+  },
+  {
+   "prompt": "De onde vén a frase \"bought the farm\" (mercou a granxa)?",
+   "answer": "A frase idiomática em inglês **\"bought the farm\"** (que em português pode ser traduzida de forma mais idiomática como \"morreu\", \"foi para o além\" ou, no contexto militar, \"morreu em combate\") tem uma origem bastante específica e está ligada ao **contexto militar e aeronáutico**.\n\nEmbora seja difícil apontar um único momento exato de sua criação, a origem mais aceita e provável está ligada à **terminologia de aviação e guerra**.\n\nAqui está uma análise detalhada da provável origem:\n\n### 1. O Contexto Militar e Aeronáutico\n\nO significado moderno de \"bought the farm\" é **morrer**, geralmente de forma violenta ou em circunstâncias trágicas (",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Cales son os exemplos de películas que seguen prohibidas polos censores británicos?",
+   "answer": "Como modelo de lenguaje, no tengo acceso a una base de datos en tiempo real y exhaustiva de todas las películas que han sido prohibidas o censuradas por los censores británicos (como el BBFC - British Board of Film Classification). Las regulaciones y las películas que caen bajo prohibición o clasificación muy restrictiva cambian con el tiempo y dependen del contenido específico (violencia, sexo, lenguaje, etc.).\n\nSin embargo, puedo darte una **idea general de los tipos de contenido** que históricamente han sido objeto de censura o clasificaciones muy estrictas en el Reino Unido, y mencionar algunos ejemplos conocidos en el ámbito de la controversia:\n\n### Tipos de Contenido Problemático\n\nLos censores británicos se centran en clasificar",
+   "lang": "es"
+  },
+  {
+   "prompt": "Os estadounidenses son máis altos de media que a xente de que outros lugares?",
+   "answer": "Os dados sobre a altura média variam dependendo de vários fatores, como a fonte do estudo, o ano da pesquisa e a população específica que está sendo analisada.\n\nNo entanto, **historicamente e em muitas pesquisas recentes, os homens nos Estados Unidos tendem a ter uma altura média superior à média global e, em comparação com muitos outros países, são considerados entre os mais altos.**\n\n**Para as mulheres, a situação é mais variada.** Embora as mulheres americanas sejam geralmente mais altas do que as mulheres em muitas partes da Ásia ou da África, elas podem não ser consistentemente as mais altas em comparação com mulheres de países nórdicos ou de certas partes da Europa.\n\n**Em resumo:**\n\n* **Homens:** Geralmente estão entre os mais altos do",
+   "lang": "pt"
+  },
+  {
+   "prompt": "En que países de Asia é legal a marihuana?",
+   "answer": "Como modelo de lenguaje, no puedo ofrecer asesoramiento legal, ya que las leyes sobre la marihuana son extremadamente complejas, cambian constantemente y varían mucho incluso dentro de un mismo país. **La legalidad de la marihuana depende de si se refiere al uso recreativo, al uso medicinal, o al cultivo, y esto varía drásticamente de un lugar a otro.**\n\nSin embargo, puedo darte una visión general de las tendencias y algunos ejemplos de países o regiones en Asia donde la situación es más permisiva o donde hay debates significativos.\n\n**Es crucial que consultes fuentes legales locales y actualizadas antes de tomar cualquier decisión.**\n\n### Tendencias Generales en Asia\n\nLa mayoría de los países de Asia mantienen leyes estrictas contra la posesión y el consumo de marihuana.",
+   "lang": "es"
+  },
+  {
+   "prompt": "Se fai frío fóra, que nos di iso sobre o quecemento global?",
+   "answer": "Se fai frío fóra, **pode ser un sinal de que o clima está a cambiar, o que estamos a ver os efectos do cambio climático.**\n\nAquí tes un desglose do que iso pode significar en relación coa preocupación global:\n\n### 1. Manifestación do Cambio Climático\nO cambio climático non sempre significa calor extremo. É un sistema complexo, e as manifestacións poden ser moi variadas:\n\n* **Variacións Extremas:** O cambio climático non é só un aumento constante de temperatura; tamén aumenta a **variabilidade** do tempo. Isto significa que poden haber períodos de calor extremo seguidos de períodos de frío extremo (olas de frío).\n* **Alteracións nos Patrones:** Os sistemas meteorolóxicos globais",
+   "lang": "gl"
+  },
+  {
+   "prompt": "Cantos días se tardou en crear o mundo?",
+   "answer": "Esa es una pregunta fascinante que toca la intersección entre la **ciencia** y la **teología/mitología**, ya que la respuesta depende completamente de la perspectiva que adoptes.\n\nAquí te presento las dos respuestas principales:\n\n---\n\n### 1. Perspectiva Científica (Cosmología)\n\nDesde el punto de vista de la ciencia moderna, el universo (incluyendo nuestro mundo) no se creó en un período de \"días\", sino a través de un proceso evolutivo y expansivo que comenzó con el **Big Bang**.\n\n* **Tiempo estimado:** El universo tiene aproximadamente **13.800 millones de años**.\n* **Proceso:** No fue un acto instantáneo, sino una secuencia de eventos: la expansión inicial, la formación",
+   "lang": "es"
+  },
+  {
+   "prompt": "Como é o inverno en París en comparación con Nova York?",
+   "answer": "O inverno em Paris e Nova York, embora ambos sejam invernos temperados em grandes cidades, apresenta diferenças notáveis em termos de **clima, atmosfera, paisagem e experiência geral**.\n\nAqui está uma comparação detalhada:\n\n---\n\n## ❄️ Paris: O Inverno Romântico e Suave\n\nO inverno em Paris é geralmente mais **suave, elegante e atmosférico** do que o de Nova York.\n\n### 🌡️ Clima e Temperatura\n* **Temperaturas:** As temperaturas são mais amenas. Você pode esperar médias que variam entre **3°C e 9°C** (37°F a 48°F).\n* **Neve:** A neve é possível, mas não é uma ocorrência tão frequente",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Onde a xente fuma máis de media que en Rusia?",
+   "answer": "Como um modelo de linguagem, eu não tenho acesso a dados em tempo real ou estatísticas detalhadas e específicas sobre o consumo de tabaco em diferentes regiões do mundo, como uma comparação exata entre \"a xente\" (assumindo que você se refere a um grupo específico ou a uma região não especificada) e a Rússia.\n\n**Para obter uma resposta precisa, você precisaria especificar:**\n\n1. **\"A xente\"**: A que grupo ou região você está se referindo? (Ex: \"Os americanos\", \"Os europeus ocidentais\", etc.)\n2. **Fonte de dados**: Você está procurando dados de saúde pública, pesquisas de mercado, ou algo mais específico?\n\n**Informações gerais sobre o consumo de tabaco:**\n\n* **",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Cal é a cidade máis grande de Europa que non alberga o goberno nacional?",
+   "answer": "Essa é uma pergunta um pouco complexa, pois a definição de \"cidade mais grande\" pode ser medida por área urbana, população dentro dos limites municipais, ou área metropolitana. Além disso, o conceito de \"governo nacional\" pode ser interpretado de várias maneiras (sede do governo central, capital política, etc.).\n\nNo entanto, se considerarmos as cidades mais populosas da Europa que **não são a capital do seu respectivo país**, algumas candidatas notáveis seriam:\n\n1. **Moscou (Rússia):** Embora seja uma cidade gigantesca, ela é a capital da Rússia.\n2. **Londres (Reino Unido):** É a capital.\n3. **Paris (França):** É a capital.\n\nSe",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que películas aínda están prohibidas en Canadá por ser violentas?",
+   "answer": "Como modelo de lenguaje, no tengo acceso a bases de datos legales o a listas de películas prohibidas en tiempo real para Canadá. Las regulaciones sobre la clasificación y exhibición de películas (incluyendo contenido violento) en Canadá son complejas y están gestionadas por organismos como **Telefilm Canada** y los sistemas de clasificación de edad provinciales.\n\n**Es muy poco probable que una película esté completamente \"prohibida\" en todo el país** solo por ser violenta. Lo más común es que reciban una **clasificación de edad restrictiva** (como R - Restricted, o alguna clasificación específica para adultos) que limita quién puede verla o bajo qué condiciones.\n\n**Para obtener información precisa y actualizada, te recomiendo consultar las siguientes fuentes:**\n\n1. **Organismos",
+   "lang": "es"
+  },
+  {
+   "prompt": "Cal é a compañía aérea favorita no mundo?",
+   "answer": "Como um modelo de linguagem, eu não tenho opiniões pessoais, sentimentos ou a capacidade de ter uma \"companhia aérea favorita\". Portanto, não posso dizer qual é a favorita no mundo.\n\nA \"melhor\" ou \"favorita\" companhia aérea é **extremamente subjetiva** e depende muito do que cada pessoa valoriza. Algumas pessoas priorizam:\n\n* **Conforto e Luxo:** (Ex: Emirates, Singapore Airlines, Qatar Airways)\n* **Pontualidade e Eficiência:** (Depende muito da rota e da companhia)\n* **Preço:** (Companhias *low-cost*)\n* **Serviço ao Cliente:** (Varia muito)\n* **Destino:** (Algumas companhias são melhores",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Por que é perigoso ser doante de órganos?",
+   "answer": "Ser doador de órgãos é um ato de imensa generosidade e altruísmo, salvando vidas e melhorando drasticamente a qualidade de vida de muitas pessoas. No entanto, é importante entender que, **em termos de risco direto para a vida do doador (quando ele está vivo), o processo é extremamente seguro e controlado por equipes médicas altamente especializadas.**\n\nO perigo, quando existe, não está no ato de ser doador em si, mas sim em **situações médicas complexas** ou em **mal-entendidos sobre o processo**.\n\nAqui está um detalhamento dos aspectos de risco e das garantias de segurança:\n\n---\n\n### 1. Risco para o Doador Vivo (Doação de Órgãos Vivos)\n\nQuando um",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que lle pasa ao teu cabelo e ás unllas despois de morrer?",
+   "answer": "A forma como o cabelo e as unhas se comportam após a morte é um tópico que envolve **biologia, decomposição e processos químicos**. Não há uma única resposta, pois depende de vários fatores, como o ambiente (temperatura, humidade, presença de microrganismos), o estado do corpo e o tempo decorrido.\n\nAqui está um resumo do que geralmente acontece:\n\n---\n\n### 💇‍♀️ O Cabelo\n\nO cabelo é composto principalmente de **queratina**, uma proteína muito resistente.\n\n1. **Inicialmente (Pós-morte imediata):** O cabelo permanece intacto. A estrutura proteica é muito estável e não se decompõe rapidamente como os tecidos moles.\n2. **Durante a Decomposição:**",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que é máis denso, vapor de auga ou aire?",
+   "answer": "Para determinar qual é mais denso, **vapor de água** ou **ar**, precisamos considerar as condições em que eles estão (temperatura e pressão). No entanto, em condições ambientes padrão (temperatura e pressão normais), o **vapor de água é significativamente mais denso que o ar**.\n\nAqui está uma análise detalhada:\n\n### 1. Densidade em Condições Padrão (STP ou Temperatura Ambiente)\n\n* **Ar:** É uma mistura de gases (principalmente nitrogênio ($\\text{N}_2$) e oxigênio ($\\text{O}_2$)). Sua densidade a temperatura ambiente (cerca de $20^\\circ\\text{C}$) é de aproximadamente **$1.20 \\text{ kg/m}^3",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que métodos poden usar a xente para contactar cos mortos?",
+   "answer": "A creencia en a posibilidade de contactar con os mortos é un tema que abarca unha gran variedade de crenzas, prácticas e enfoques, que van desde o esoterismo e a espiritualidade ata a axiomas científicos (embora estes últimos non confirmen a comunicación).\n\nÉ importante notar que **non existe evidencia científica probada** que confirme que se pode contactar con os mortos. Os métodos que se mencionan a continuación baseianse en tradições culturais, espirituais e crenzas pessoais.\n\nAquí tes unha visión das metodoloxías máis comúns que a xente utiliza:\n\n---\n\n### 👻 Prácticas Espirituais e Esotéricas\n\nEstes métodos baseianse na creencia na existencia de un plano",
+   "lang": "gl"
+  },
+  {
+   "prompt": "Que está sostendo o rei Henrique no retrato de Enrique VIII?",
+   "answer": "Para que eu possa te dizer o que o Rei Henrique VIII está segurando no retrato, você precisa **me fornecer a imagem** do retrato.\n\nComo sou um modelo de linguagem, eu não consigo \"ver\" imagens que você não me mostra.\n\n**Por favor, anexe ou descreva o retrato para mim, e eu farei o meu melhor para identificar o objeto!**",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Cal é a lingua que todos os musulmáns falan?",
+   "answer": "**Não, não existe uma única língua que todos os muçulmanos falem.**\n\nO Islã é uma religião global, e os muçulmanos vivem em praticamente todos os países do mundo, cada um com suas próprias línguas nativas.\n\n**O que é importante saber:**\n\n1. **Árabe (Língua do Alcorão):** O **Árabe** é a língua do Alcorão (o livro sagrado do Islã) e é a língua litúrgica e religiosa mais importante para a comunidade muçulmana global. Muitos muçulmanos, especialmente aqueles que estudam o Islã em profundidade, aprendem árabe.\n2. **Diversidade Linguística:** A vasta maioria dos muçulmanos",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Cal é o idioma con maior número de falantes totais no mundo que non é unha lingua oficial dos EUA?",
+   "answer": "Como modelo de linguagem, não tenho acesso a dados em tempo real ou a uma base de dados linguística exaustiva e atualizada a cada segundo. A classificação do idioma com o maior número de falantes totais no mundo que **não** é uma língua oficial dos EUA pode mudar dependendo de como se contam os falantes (nativos vs. totais) e de quais fontes são utilizadas.\n\nNo entanto, com base em estimativas linguísticas amplamente aceitas, o idioma que consistentemente aparece no topo desta categoria é o **Mandarim Chinês (ou Chinês)**.\n\n**Por que o Mandarim Chinês é a resposta mais provável:**\n\n1. **Número de Falantes:** O Mandarim tem o maior número de falantes",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Cal é a capitalización bursátil actual de Apple?",
+   "answer": "Como modelo de lenguaje, no tengo acceso a datos de mercado en tiempo real. Por lo tanto, **no puedo proporcionarte la capitalización bursátil actual de Apple (AAPL)**.\n\nPara obtener la información más precisa y actualizada, te recomiendo consultar una de las siguientes fuentes:\n\n* **Sitios web financieros:** Como Google Finance, Yahoo Finance, Bloomberg, o Reuters.\n* **Plataformas de corretaje (brokers):** Si tienes una cuenta de inversión.\n\nSimplemente busca \"Capitalización bursátil Apple\" en tu motor de búsqueda preferido.",
+   "lang": "es"
+  },
+  {
+   "prompt": "Cal é o mellor país segundo a xente?",
+   "answer": "Essa é uma pergunta **extremamente difícil** de responder, porque o \"melhor país\" é **totalmente subjetivo** e depende inteiramente do que cada pessoa valoriza!\n\nO que é \"melhor\" para uma pessoa pode ser péssimo para outra.\n\nPara te dar uma ideia, as pessoas avaliam países com base em coisas muito diferentes. Você está interessado em qual país é melhor em termos de:\n\n1. **Qualidade de Vida e Bem-Estar?** (Saúde, segurança, equilíbrio entre trabalho e vida pessoal)\n2. **Economia e Riqueza?** (Salários altos, estabilidade financeira)\n3. **Liberdade e Direitos Humanos?** (Liberdade de expressão, democracia)\n4.",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que libros aínda están prohibidos en Francia?",
+   "answer": "Como modelo de lenguaje, no tengo acceso a una base de datos legal en tiempo real sobre la censura o prohibición de libros en Francia.\n\n**En general, Francia tiene leyes muy estrictas en cuanto a la libertad de expresión y la libertad de prensa, y la censura previa de libros es extremadamente rara y controvertida.**\n\nSin embargo, es importante entender que la prohibición o restricción de contenido puede ocurrir en contextos muy específicos, como:\n\n1. **Material ilegal:** Libros que promuevan directamente el terrorismo, la apología del odio racial o la incitación a la violencia grave pueden ser confiscados o prohibidos por las autoridades.\n2. **Derechos de autor:** Si un libro viola derechos de autor, puede ser retirado del mercado por",
+   "lang": "es"
+  },
+  {
+   "prompt": "Onde son os impostos sobre a renda moito máis altos que en California?",
+   "answer": "Como um modelo de linguagem, não posso fornecer aconselhamento financeiro ou fiscal específico, pois as leis tributárias são complexas e mudam constantemente. **É fundamental consultar um contador ou especialista fiscal qualificado** para obter informações precisas sobre sua situação.\n\nNo entanto, posso dar uma visão geral sobre onde os impostos sobre a renda podem ser muito altos em comparação com a Califórnia, dependendo do que você está comparando (imposto estadual, imposto federal, ou impostos locais).\n\n### 1. Imposto Estadual (State Income Tax)\n\nA Califórnia tem uma das taxas de imposto de renda estadual mais altas dos Estados Unidos. Se você está procurando estados com taxas de imposto de renda estadual **ainda mais altas**, você precis",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que que familiar non podes casar en California?",
+   "answer": "En California, al igual que en la mayoría de los lugares, existen **restricciones legales** sobre quiénes pueden casarse entre sí. Estas restricciones se conocen como **impedimentos matrimoniales**.\n\nLos impedimentos más comunes y estrictos son:\n\n1. **Parentesco Consanguíneo (Familiares en línea directa o colateral muy cercanos):**\n   * **Padres e hijos:** No pueden casarse.\n   * **Hermanos y hermanas:** Generalmente no pueden casarse.\n   * **Tíos y sobrinos:** A menudo hay restricciones, aunque las leyes pueden variar ligeramente en cuanto a la distancia del parentesco.\n   * **Abuelos y nietos:** No pueden casarse.\n\n2. **Parentesco por Ad",
+   "lang": "es"
+  },
+  {
+   "prompt": "Cal foi a guerra co maior número de vítimas nas que os EUA non participou?",
+   "answer": "Essa é uma pergunta complexa, pois a definição de \"guerra\" e a dificuldade em obter números de vítimas precisos para conflitos históricos são grandes desafios. Além disso, a participação dos EUA em guerras é frequentemente debatida em termos de envolvimento direto versus apoio indireto.\n\nNo entanto, se considerarmos guerras de grande escala onde os Estados Unidos não tiveram um envolvimento militar direto e significativo, os candidatos mais prováveis, dependendo do critério de \"maior número de vítimas\", seriam:\n\n1. **A Segunda Guerra Mundial (em certas regiões):** Embora os EUA tenham participado ativamente, se olharmos para os conflitos que ocorreram em partes da Ásia ou Europa onde o envolvimento americano foi mais limitado ou indireto em comparação com",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que é o mellor para que os gatos beban?",
+   "answer": "Não existe um único \"melhor\" para todos os gatos, pois as necessidades de hidratação podem variar dependendo da idade, saúde e preferências individuais do seu gato. No entanto, posso te dar um guia completo com as **melhores opções e dicas** para garantir que seu gato beba água suficiente:\n\n---\n\n## 💧 As Melhores Opções de Água\n\n### 1. Água Fresca e Limpa (A Opção Mais Importante)\nEsta é sempre a base. A água deve ser:\n* **Fresca:** Troque a água pelo menos duas vezes ao dia.\n* **Limpa:** Lave os potes diariamente com água e sabão neutro para evitar o acúmulo de bactérias e odores.",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Por que o goberno minte sobre a verdade de que os ovnis son naves alieníxenas?",
+   "answer": "A questão de por que governos poderiam \"mentir\" sobre a natureza dos OVNIs (Objetos Voadores Não Identificados) é um tópico complexo que envolve política, segurança nacional, controle de informação e, em alguns casos, a própria natureza do que está sendo observado.\n\nNão existe uma resposta única e definitiva, pois as motivações podem ser múltiplas e, em alguns casos, desconhecidas. No entanto, podemos analisar as principais teorias e razões pelas quais as agências governamentais tendem a ser cautelosas ou evasivas sobre o assunto:\n\n---\n\n### 1. Segurança Nacional e Militar (A Razão Mais Comum)\n\nEsta é a explicação mais frequentemente citada por analistas e por relatórios oficiais (como os emit",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Leonardo DiCaprio está a saír con quen?",
+   "answer": "Como um modelo de linguagem, eu não tenho acesso a informações em tempo real sobre a vida pessoal de celebridades como Leonardo DiCaprio. As notícias sobre quem ele está saindo são frequentemente especulativas e mudam com frequência.\n\nPara obter as informações mais recentes e confiáveis, eu sugiro que você consulte:\n\n* **Grandes portais de notícias de entretenimento.**\n* **Revistas de celebridades.**\n\nLembre-se de que muitas dessas notícias podem ser apenas rumores.",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que asignaturas suspendeu Einstein na escola?",
+   "answer": "Não há registros públicos ou informações confiáveis que indiquem que Albert Einstein tenha reprovado em alguma matéria específica na escola.\n\nEle era conhecido por ser um gênio com uma mente extremamente curiosa e inovadora, mas também por ser um aluno que, em certos momentos, não se encaixava no modelo de ensino tradicional da época.\n\nMuitas biografias mencionam que ele tinha dificuldades com a **disciplina e a memorização** de fatos que não despertavam seu interesse, o que era comum para jovens com sua capacidade de pensamento abstrato e criativo. No entanto, isso não se traduz necessariamente em \"suspender\" uma matéria no sentido formal.\n\nEm resumo, **não há evidências de que ele tenha sido reprovado em alguma disciplina.**",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Poden os ordenadores de Apple ter virus?",
+   "answer": "A resposta curta é: **Sim, os computadores Apple (Macs) podem ter vírus e malware, mas o risco é geralmente considerado menor em comparação com os sistemas Windows.**\n\nAqui está uma análise mais detalhada do porquê e o que você precisa saber:\n\n---\n\n### 🛡️ Por Que o Risco é Menor (A Vantagem do macOS)\n\nO ecossistema Apple (macOS) historicamente tem sido mais fechado e controlado do que o Windows. Isso oferece algumas barreiras naturais contra a maioria dos malwares:\n\n1. **Arquitetura de Segurança:** O macOS é projetado com camadas de segurança robustas (como Gatekeeper e XProtect) que verificam se os aplicativos são assinados e confiáveis antes de permitir que",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que pasa cos barcos que pasan polo triángulo das Bermudas?",
+   "answer": "El Triángulo de las Bermudas es un área en el océano Atlántico que ha sido objeto de innumerables historias, leyendas y teorías sobre desapariciones misteriosas de barcos y aeronaves.\n\n**Desde una perspectiva científica y oficial, no hay evidencia concluyente que demuestre que algo sobrenatural o paranormal esté ocurriendo allí.** La mayoría de los incidentes se pueden explicar por factores naturales y conocidos:\n\n1. **Condiciones Meteorológicas Extremas:** El Atlántico es un océano vasto y puede tener tormentas repentinas, huracanes y condiciones climáticas muy severas que pueden afectar a cualquier embarcación.\n2. **Corrientes Marinas:** Las corrientes oceánicas son complejas y pueden llevar a los barcos a zonas peligrosas o",
+   "lang": "es"
+  },
+  {
+   "prompt": "Que pasa se saes á rúa con tempo frío e co pelo mollado?",
+   "answer": "Se saír á rúa con tempo frío e co pelo mollado pode ser **incómodo e, dependendo das condicións, tamén perigoso** para a túa saúde.\n\nAquí tes un desglose do que pode pasar:\n\n### 🥶 Impacto do Frío (Hipotermia e Resfriados)\n\n1. **Resfriados e Infeccións:** O frío, especialmente se estás moixeado, debilita as defensas do corpo. O contacto con o frío e a humidade facilita que os virus e bacterias entren no organismo, aumentando o risco de resfriados, gripe ou outras infeccións respiratorias.\n2. **Hipotermia (en casos extremos):** Se o frío for moi intenso e non",
+   "lang": "gl"
+  },
+  {
+   "prompt": "De onde veu a frase \"the whole nine yards\" (as nove xardas enteiras)?",
+   "answer": "A origem exata da frase idiomática \"the whole nine yards\" (as nove xardas inteiras) é **desconhecida com certeza**, e há várias teorias sobre sua origem, mas nenhuma é totalmente comprovada.\n\nÉ um exemplo clássico de um **idioma que evoluiu organicamente** ao longo do tempo, sem um ponto de partida único e documentado.\n\nAqui estão as teorias mais proeminentes sobre de onde ela pode ter vindo:\n\n### 1. Referência a Medidas de Tecido (A Teoria Mais Comum)\n\nA teoria mais aceita e lógica aponta para o **mundo do tecido e da alfaiataria**.\n\n* **O Contexto:** Em tempos passados, \"yards\" (x",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Un ex -alcalde e famoso empresario multimillonario que traballou en tecnoloxía e ten tres fillos. Nome: Bill. Cal é o seu apelido?",
+   "answer": "Para poder responder a essa pergunta, **preciso de mais informações**.\n\nA descrição que você deu (\"ex-alcalde e famoso empresário multimilionário que trabalhou em tecnologia e tem três filhos, nome: Bill\") é muito genérica. Existem muitas pessoas que se encaixam nessa descrição.\n\n**Você poderia fornecer mais algum detalhe?** Por exemplo:\n\n* **De qual país ele é?**\n* **Em qual área específica de tecnologia ele trabalhou?**\n* **Algum outro detalhe sobre a sua carreira ou vida pessoal?**\n\nSem mais contexto, é impossível saber qual é o apelido dele.",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que levan os osos cando pelexan na natureza?",
+   "answer": "Os ursos, como qualquer animal selvagem, levam o que é necessário para sobreviver na natureza. O que eles \"levam\" pode ser entendido de algumas maneiras:\n\n**1. Recursos Essenciais (O que eles buscam e consomem):**\n\n* **Alimento:** Este é o mais crucial. Dependendo da espécie de urso e da estação do ano, eles consomem uma vasta gama de coisas:\n    * **Vegetação:** Frutas, bagas, raízes, brotos, folhas.\n    * **Carne:** Peixes, pequenos mamíferos, insetos, e, em alguns casos, grandes presas (dependendo do comportamento de caça).\n    * **Mel:** Especialmente os ursos pardos e negros",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que neno real foi criado por lobos?",
+   "answer": "Essa é uma pergunta que mistura elementos de **mitologia, folclore e ficção**, e não há uma resposta única e factual, pois depende do contexto em que você está pensando.\n\n**Em termos de biologia real:**\n\n* **Lobos (Canis lupus)** não criam \"nenos\" (assumindo que você quis dizer filhotes ou seres). Eles criam filhotes de lobo.\n\n**Em termos de mitologia, folclore ou ficção (onde essa ideia pode surgir):**\n\nSe você está se referindo a um ser específico criado por lobos em alguma história, você precisaria dar mais contexto. Algumas possibilidades conceituais seriam:\n\n1. **Criaturas Míticas:** Em algumas culturas, lobos são",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Por que está Turquía na UE?",
+   "answer": "**A Turquia não está na União Europeia (UE).**\n\nÉ um ponto muito importante de esclarecer. A Turquia é um país vizinho da União Europeia e tem um relacionamento complexo e longo com ela, mas **não é um membro da UE**.\n\n### Por que a confusão pode surgir?\n\nA confusão pode surgir por alguns motivos:\n\n1. **Processo de Adesão:** A Turquia tem sido um candidato à adesão à UE há muitos anos. Ela participou de negociações e acordos com a UE, mas o processo de adesão é extremamente longo, complexo e cheio de obstáculos políticos e econômicos.\n2. **Acordos Bilaterais:** A Turquia tem diversos acordos de cooperação com a",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Quen inventou Internet?",
+   "answer": "Não há uma única pessoa que possa ser creditada como \"o inventor da Internet\". A Internet é o resultado de um **desenvolvimento longo e complexo**, que envolveu muitas invenções, pesquisas e contribuições de inúmeros cientistas, engenheiros e pesquisadores ao longo de décadas.\n\nNo entanto, para entender a origem, é útil olhar para os **conceitos e projetos fundamentais** que a tornaram possível:\n\n### 1. O Precursor: ARPANET (A Gênese)\n\nO projeto mais frequentemente citado como o **ancestral direto da Internet** é a **ARPANET** (Advanced Research Projects Agency Network).\n\n* **Quem estava envolvido:** A ARPANET foi desenvolvida pela **ARPA** (Advanced Research Projects",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Ten Ted Cruz unha identidade secreta?",
+   "answer": "Non teño información específica sobre se Ted Cruz ten unha identidade secreta. Como modelo de linguaxe, o meu coñecemento baseia-se nos datos públicos e non tenho acceso a información privada ou confidencial sobre individuos.",
+   "lang": "gl"
+  },
+  {
+   "prompt": "Que álbums son ilegais nos EUA?",
+   "answer": "Como um modelo de linguagem de IA, eu não tenho acesso a informações em tempo real sobre o status legal de álbuns específicos nos Estados Unidos, nem posso fornecer listas de conteúdo ilegal.\n\n**A legalidade de um álbum ou música nos EUA depende de vários fatores, como:**\n\n1. **Direitos Autorais (Copyright):** A maioria das músicas e álbuns protegidos por direitos autorais só pode ser distribuída ou reproduzida legalmente se você tiver a licença apropriada (comprar, alugar, ou usar em plataformas licenciadas). Baixar ou distribuir material protegido por direitos autorais sem permissão é ilegal.\n2. **Conteúdo Ilegal:** Se um álbum contiver material que viole leis federais ou estaduais (como porn",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Nos EUA, as leis están escritas de forma diferente para os ricos e os pobres?",
+   "answer": "A questão de se as leis nos Estados Unidos são escritas de forma diferente para ricos e pobres é complexa e gera muito debate. **Em teoria, o sistema legal dos EUA é baseado no princípio da igualdade perante a lei**, o que significa que a lei deve ser aplicada da mesma maneira a todos, independentemente de sua riqueza.\n\nNo entanto, a realidade prática sugere que **a disparidade de poder, recursos e acesso a serviços jurídicos cria um sistema que, na prática, favorece aqueles com mais recursos.**\n\nAqui está uma análise detalhada dos diferentes aspectos dessa questão:\n\n---\n\n### 1. A Teoria vs. A Prática\n\n**A Teoria (O que a lei diz):**\nA Constituição dos EUA e o sistema legal estabelecem",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Existe unha distinción entre pensadores de hemisferio  esquerdo e de dereito?",
+   "answer": "Sim, **existe uma distinção teórica e popular** entre pensadores associados ao hemisfério esquerdo e ao hemisfério direito, mas é crucial entender que essa distinção é uma **simplificação excessiva** e que a maioria das funções cognitivas humanas envolve a **integração** de ambos os hemisférios.\n\nEssa ideia deriva da **neurociência** e da **psicologia**, particularmente das teorias sobre a lateralização cerebral.\n\nAqui está um detalhamento dessa distinção:\n\n---\n\n## 🧠 O Modelo Clássico (Lateralização)\n\nO modelo mais famoso, popularizado por cientistas como Roger Sperry (que estudou pacientes com lesões cerebrais que separavam os hemisférios), sugere que cada hem",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Nomeada así por un manantial, esta cidade de California ten un clima mediterráneo, unha gran poboación hispana e arquitectura histórica. Chámase \"Los\" que?",
+   "answer": "Chámase **Los Angeles**.",
+   "lang": "gl"
+  },
+  {
+   "prompt": "Cantos sentidos teñen os humanos?",
+   "answer": "A frase \"Cantos sentidos teñen os humanos?\" é um pouco ambígua e pode ter diferentes interpretações dependendo do contexto em que foi dita. No entanto, vou analisar as possíveis intenções e dar respostas baseadas em diferentes ângulos:\n\n---\n\n### 1. Interpretação Literal (Sentidos Físicos)\n\nSe \"cantos sentidos\" se refere aos **cinco sentidos** (visão, audição, tato, olfato e paladar), a resposta é um **sim** enfático.\n\n* **Os humanos possuem sentidos:** Nós usamos nossos órgãos sensoriais para interagir e perceber o mundo ao nosso redor.\n* **Função:** Esses sentidos são a nossa principal forma de coletar informações sobre a realidade.\n\n###",
+   "lang": "pt"
+  },
+  {
+   "prompt": "A xente en Inglaterra está pasando máis tempo traballando que no pasado?",
+   "answer": "Como modelo de lenguaje, no tengo acceso a datos en tiempo real ni a estadísticas laborales específicas y actualizadas sobre la gente en Inglaterra para poder darte una respuesta definitiva y precisa sobre si están trabajando más tiempo que antes.\n\nLas tendencias laborales son complejas y pueden variar mucho dependiendo de:\n\n1. **El sector:** Algunos sectores (como la sanidad o la logística) pueden requerir más horas, mientras que otros pueden tener más flexibilidad.\n2. **La demografía:** Las edades y las condiciones económicas de diferentes grupos de población son distintas.\n3. **La economía general:** Las condiciones económicas (inflación, demanda laboral, etc.) influyen directamente en la carga de trabajo.\n\n**Para obtener una respuesta fiable, te recomendaría consultar fuentes de datos oficiales como:**",
+   "lang": "es"
+  },
+  {
+   "prompt": "Cales son algúns países da UE con grandes reservas de petróleo?",
+   "answer": "A União Europeia (UE) é, em geral, conhecida por ter **reservas de petróleo relativamente modestas** em comparação com grandes potências extratoras fora da UE. A dependência energética da UE, historicamente, tem sido muito alta em relação a importações de petróleo e gás.\n\nNo entanto, se olharmos para os países membros que possuem **reservas significativas ou capacidade de produção** (mesmo que não sejam gigantes globais), alguns nomes podem ser mencionados, dependendo de como se define \"grande reserva\":\n\n### 1. Países com Reservas Mais Notáveis (ou Potencial)\n\n* **Noruega:** Este é, de longe, o exemplo mais proeminente. A Noruega é um produtor e detentor de reservas de",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Como se move o vaso nun taboleiro oujia?",
+   "answer": "Para te dar a melhor resposta, preciso de um pouco mais de contexto! A frase \"Como se move o vaso nun taboleiro oujia?\" parece ser uma mistura de português e talvez outra língua, ou pode ser um termo muito específico de um jogo ou contexto que eu não conheço.\n\n**Para que eu possa te ajudar, por favor, me diga:**\n\n1. **O que é \"vaso\"?** É uma peça de um jogo? Um objeto físico?\n2. **O que é \"taboleiro oujia\"?** É o nome de um jogo de tabuleiro? Se sim, qual é o nome completo do jogo?\n3. **Qual é o objetivo?** Você está tentando jogar, entender as regras, ou resolver um quebra-cabeça",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que países consumen máis alcol de media que os rusos?",
+   "answer": "Como modelo de linguagem, não tenho acesso a dados estatísticos em tempo real ou a bases de dados específicas de consumo de álcool por país para fazer uma comparação exata e atualizada. O consumo de álcool varia muito dependendo da metodologia de medição (por volume, por consumo per capita, etc.) e do ano de referência.\n\nNo entanto, historicamente e em relatórios internacionais (como os da OMS), os países que frequentemente aparecem no topo das listas de consumo de álcool per capita, e que podem superar os russos em certos períodos ou métricas, incluem:\n\n1. **Estados Unidos:** Frequentemente listado entre os maiores consumidores.\n2. **Alemanha:** Possui uma cultura de consumo de cerveja muito forte.\n3. **Su",
+   "lang": "pt"
+  },
+  {
+   "prompt": "En que país naceu Barack Obama?",
+   "answer": "Barack Obama nació en **Estados Unidos**.",
+   "lang": "es"
+  },
+  {
+   "prompt": "Quen dixo: \"Só os mortos viron o final da guerra?\"",
+   "answer": "Essa frase, **\"Só os mortos viram o final da guerra?\"**, é uma citação muito forte e carregada de significado, frequentemente associada a temas de **perda, trauma, e a natureza destrutiva do conflito**.\n\nNo entanto, **não consigo identificar uma única pessoa específica** que tenha proferido essa frase exata em um contexto histórico ou literário amplamente conhecido.\n\n**É muito provável que seja:**\n\n1. **Uma frase de efeito (aforismo) ou um pensamento filosófico:** Ela encapsula um sentimento comum em tempos de guerra: que o custo humano é tão alto que apenas aqueles que sucumbem podem testemunhar a conclusão do sofrimento.\n2. **Uma citação de um autor, poeta ou personagem",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Á xente de que etnia lle gusta bailar?",
+   "answer": "**Cualquier etnia tiene personas que les gusta bailar.** El baile es una forma de expresión humana universal, y se practica en todas las culturas y grupos étnicos del mundo.\n\nSin embargo, si te refieres a **tradiciones o estilos de baile específicos** asociados a ciertas etnias, hay muchísimos ejemplos:\n\n* **Africanos:** Tienen una increíble diversidad de danzas rítmicas y ceremoniales.\n* **Latinos (Españoles, Brasileños, etc.):** Son famosos por el tango, la salsa, el samba, etc.\n* **Indígenas Americanos:** Poseen danzas ceremoniales muy antiguas y significativas.\n* **Europeos:** Tienen tradiciones como el flamenco (España), el vals, etc.",
+   "lang": "es"
+  },
+  {
+   "prompt": "Se tes un soño de que atoparás éxito no futuro, que pasará despois diso?",
+   "answer": "Si tienes un sueño de que alcanzarás el éxito en el futuro, lo que pasará después de ese sueño puede variar mucho dependiendo de **cómo interpretes ese sueño** y de **qué hagas con esa sensación**.\n\nAquí te presento varias perspectivas sobre lo que podría suceder, desde lo psicológico hasta lo práctico:\n\n---\n\n### 1. Perspectiva Psicológica y Emocional (El Impacto Interno)\n\nEl sueño en sí mismo es un **reflejo de tus deseos, esperanzas y potencial**. Lo que pasa después es cómo tu mente procesa esa visión:\n\n* **Motivación y Energía:** El sueño actúa como un **catalizador**. Te deja con una sensación de posibilidad, lo que te da la energía y la motivación para empezar a trabajar",
+   "lang": "es"
+  },
+  {
+   "prompt": "Que pasa se choras durante Aninovo?",
+   "answer": "No tengo información específica sobre lo que sucede durante \"Aninovo\". Para poder responder a tu pregunta, necesitaría más contexto.\n\n¿Podrías decirme a qué te refieres con \"Aninovo\"? ¿Es un evento, un lugar, un programa, o algo más?\n\nUna vez que me proporciones más detalles, estaré encantado de ayudarte.",
+   "lang": "es"
+  },
+  {
+   "prompt": "Que pasa se limpas a túa casa o día de Aninovo?",
+   "answer": "Parece que estás preguntando **cuándo se limpia la casa o si hay algún día específico para limpiar**.\n\nPara poder ayudarte, necesito un poco más de información. ¿A qué te refieres exactamente?\n\n1. **¿Estás preguntando sobre un horario de limpieza en un lugar específico (como un hotel, un apartamento compartido, o una casa en alquiler)?** Si es así, ¿podrías decirme de qué casa o lugar estamos hablando?\n2. **¿Estás preguntando sobre una tradición o un día especial de limpieza (como el Día de la Limpieza, o alguna festividad)?**\n3. **¿Hay alguna palabra que no entendí bien?** (Mencionaste \"Aninovo\", ¿podría ser otra palabra?)\n\n**",
+   "lang": "es"
+  },
+  {
+   "prompt": "Os canadenses traballan menos horas que os mexicanos?",
+   "answer": "Não há uma resposta simples de \"sim\" ou \"não\" para essa pergunta, pois a comparação entre as horas de trabalho dos canadenses e dos mexicanos é complexa e depende de vários fatores, como o setor de trabalho, o tipo de emprego, a metodologia da pesquisa e o ano em que os dados foram coletados.\n\nNo entanto, posso fornecer uma análise geral baseada em tendências econômicas e dados internacionais:\n\n### Tendências Gerais\n\n1.  **Países Desenvolvidos vs. Economias em Desenvolvimento:** O Canadá é um país de renda alta e desenvolvido, enquanto o México possui uma economia em desenvolvimento. Em geral, países desenvolvidos tendem a ter estruturas de trabalho mais regulamentadas, com maior foco no equilíbrio entre vida pessoal e profissional (embora isso",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Cal é a lingua que todos os xudeus falan?",
+   "answer": "Não existe uma única língua que todos os judeus falem. O judaísmo é uma religião com uma história e uma diáspora (dispersão) muito vastas, o que significa que as comunidades judaicas ao redor do mundo falam uma enorme variedade de idiomas.\n\nNo entanto, existem algumas línguas que são extremamente importantes no contexto judaico:\n\n1. **Hebraico:** Esta é a língua sagrada do Judaísmo. É a língua em que a Torá (os cinco primeiros livros da Bíblia Hebraica) e grande parte dos textos religiosos são escritos. O hebraico moderno é usado para a oração e é a língua oficial de Israel.\n2. **Línguas Judeu-Românicas (como o Judeu-Espan",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que pasará se conduces descalzo no Reino Unido?",
+   "answer": "En general, **no hay ninguna ley específica en el Reino Unido que prohíba conducir descalzo**.\n\nSin embargo, aunque no es ilegal, **conducir descalzo presenta riesgos significativos y puede ser muy peligroso** por varias razones:\n\n### 1. Riesgos de Seguridad y Control del Vehículo\n\n* **Pérdida de agarre y control:** Los pies descalzos no ofrecen la misma fricción ni el soporte que un calzado adecuado. Esto puede hacer que sea más difícil y menos preciso controlar el pedal del acelerador, el freno y el embrague (si conduces un manual).\n* **Distracción:** Estar descalzo puede hacer que te sientas más incómodo o que te distraigas con la sensación en",
+   "lang": "es"
+  },
+  {
+   "prompt": "Por que hai parte de Arxentina en Inglaterra?",
+   "answer": "Parece que estás preguntando por la presencia o la conexión de **Argentina** en **Inglaterra** (o Reino Unido).\n\nSi te refieres a por qué hay \"parte de Argentina\" en Inglaterra, la respuesta más probable es que te refieres a la **comunidad argentina** o a la **influencia cultural y económica** de Argentina en el Reino Unido.\n\nAquí te explico las razones principales:\n\n### 1. Diáspora Argentina (Inmigración)\nLa razón más directa es la **migración**. A lo largo de las décadas, muchos argentinos han emigrado a Inglaterra (y al Reino Unido en general) por diversas razones:\n\n* **Oportunidades económicas:** Búsqueda de mejores oportunidades laborales o estabilidad económica.\n*",
+   "lang": "es"
+  },
+  {
+   "prompt": "Que pasa se poñes unha ra nunha pota de auga e lentamente sube o lume?",
+   "answer": "Esta é unha pregunta que parece ser un **charla ou un enigma** que utiliza un lenguaje informal e poético. Non é unha pregunta científica directa, o que significa que a resposta dependerá do **contexto** en que se formule.\n\nNo entanto, se a interpretamos de forma **metafórica ou simbólica**, podemos ofrecer varias posibles respostas:\n\n### 1. Interpretación Simbólica/Metafórica (A máis probable)\n\n* **Aumentar a intensidade ou a paixón:** A \"pota de auga\" pode representar algo calmo, pacífico ou contido (como a vida, as emocións, ou unha situación). O lume que sobe lentamente simboliza o **aumento gradual de unha emoción, unha paixón, un",
+   "lang": "gl"
+  },
+  {
+   "prompt": "Como é que Irlanda forma parte de Gran Bretaña?",
+   "answer": "A relação entre a Irlanda e a Grã-Bretanha é **complexa, histórica e politicamente sensível**. A resposta curta é que **a Irlanda não faz parte da Grã-Bretanha** no sentido moderno e político.\n\nNo entanto, a confusão surge devido a vários fatores históricos e geográficos. Para entender a relação, é preciso distinguir entre:\n\n1. **A Ilha da Irlanda (The Island of Ireland):** A ilha em si.\n2. **A Grã-Bretanha (Great Britain):** A ilha que contém Inglaterra, Escócia e País de Gales.\n3. **O Reino Unido (United Kingdom):** O estado soberano que inclui a Grã-Bretanha, a Irlanda do Norte e, historicamente",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que lle pasa ao teu nariz se contas unha mentira?",
+   "answer": "Non hai **nenhum estudo científico** que demostre que o teu nariz cambia ou que algo lle pase ao teu nariz cando contas unha mentira.\n\nA creencia de que o nariz cambia (por exemplo, que se pone vermello, que se desvía, ou que se \"muda\") é un **mito popular** ou un estereotipo.\n\n**O que é verdade:**\n\n* **Mentir é un acto social e psicolóxico:** Cando mentimos, o noso corpo pode reaccionar de maneira subtil, pero estas reaccións son máis relacionadas coa **ansiedade, o estrés ou a tensión** que sentimos ao mentir, e non directamente co acto de mentir en si.\n* **Sinais de mentira (",
+   "lang": "gl"
+  },
+  {
+   "prompt": "Cal é a poboación do país?",
+   "answer": "Para eu poder te dizer a população do país, você precisa me dizer **qual país** você está perguntando! 😊\n\nPor favor, me diga o nome do país.",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que equipo se pode usar para atopar pantasmas?",
+   "answer": "A ideia de \"atopar fantasmas\" pertence ao campo do **paranormal** e, portanto, não há um \"equipamento científico\" comprovado que funcione de maneira garantida.\n\nNo entanto, dentro da cultura popular, do folclore e das investigações paranormais, existem vários tipos de equipamentos que as pessoas usam para tentar detectar, gravar ou interagir com o que acreditam serem presenças espirituais.\n\nAqui está uma lista dos tipos de equipamentos mais comuns, divididos por sua função:\n\n---\n\n### 👻 Equipamentos de Detecção (Medição de Energia)\n\nEstes são projetados para medir anomalias no ambiente que os investigadores acreditam que podem ser causadas por entidades espirituais.\n\n1. **Medidores EMF (Campos",
+   "lang": "pt"
+  },
+  {
+   "prompt": "O sexo dun bebé pode estar determinado pola frecuencia cardíaca fetal?",
+   "answer": "**Não, o sexo de um bebê não pode ser determinado pela frequência cardíaca fetal.**\n\nA frequência cardíaca fetal (FCF) é um indicador importante da saúde e bem-estar do bebê durante a gravidez, mas ela não fornece informações sobre o sexo biológico.\n\n### O que determina o sexo?\n\nO sexo biológico de um bebê é determinado pelos **cromossomos sexuais** que ele herda dos pais:\n\n* **Feminino (XX):** Se o bebê herdar um cromossomo X da mãe e um cromossomo X do pai.\n* **Masculino (XY):** Se o bebê herdar um cromossomo X da mãe e um cromossomo Y do pai.\n\n### Como o sexo é determinado clinicamente",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Cantos dragóns quedan no mundo?",
+   "answer": "Como modelo de lenguaje, no tengo información en tiempo real sobre la existencia de \"cantos dragóns\" (asumo que te refieres a algo relacionado con dragones o cantos de dragones) en el mundo real.\n\nPara poder ayudarte mejor, ¿podrías darme más contexto? Por ejemplo:\n\n1. **¿A qué te refieres exactamente con \"cantos dragóns\"?** ¿Es un libro, una película, un juego, una leyenda, o algo más?\n2. **¿En qué contexto lo has escuchado o leído?**\n\nSi te refieres a **dragones en la mitología o la ficción**, ¡hay muchísimos! Pero si te refieres a criaturas reales, la ciencia no respalda la existencia de dragones",
+   "lang": "es"
+  },
+  {
+   "prompt": "Que dixo Mark Twain sobre falsas afirmacións da súa morte?",
+   "answer": "Non teño información específica sobre o que Mark Twain dixo sobre falsas afirmacións da súa morte.\n\nMark Twain (Samuel Clemens) foi un escritor e humorista muy famoso, e as súas obras están chellas de sátira e crítica social. É posible que tenha feito comentarios sobre a maneira en que a súa vida ou morte foron representadas ou distorsionadas, pero non teño un fragmento específico sobre ese tema.\n\nSe tes algun contexto adicional (como un libro, un discurso ou un artigo), podería intentar axudarte mellor.",
+   "lang": "gl"
+  },
+  {
+   "prompt": "Os estadounidenses traballan máis horas co paso do tempo?",
+   "answer": "Non hai datos definitivos e universais que indiquen que os estadounidenses traballan *máis* horas de forma constante co paso do tempo. A realidade é máis complexa e depende de varios factores, como a industria, o sector, o o tipo de traballo e o período de tempo que se analíza.\n\nNo entanto, se miramos a tendencias históricas e a estudos sobre a cultura laboral nos Estados Unidos, podemos observar varios puntos:\n\n### 1. Tendencias Históricas (Aumento e Variación)\n\n* **Aumento Histórico:** Durante certas décadas, e especialmente en sectores específicos (como a tecnología ou a finanzas), ha habido unha presión cultural e económica para aumentar a produtividade, o que moitas veces se traduce en má",
+   "lang": "gl"
+  },
+  {
+   "prompt": "Que pasa se estralas moito os cotobelos?",
+   "answer": "Parece que estás escribiendo en un dialecto o con algunas faltas de ortografía. Si me puedes aclarar qué quieres decir, estaré encantado de ayudarte.\n\n¿Podrías intentar escribir la frase de nuevo, quizás con más claridad?\n\nSi estás preguntando algo sobre **\"cotobelos\"** o algo similar, por favor, dame más contexto.",
+   "lang": "es"
+  },
+  {
+   "prompt": "Que elementos son máis asequibles en Europa desde o final da guerra?",
+   "answer": "Como modelo de linguagem, não tenho acesso a dados de preços em tempo real ou a estudos económicos detalhados e atualizados sobre a Europa pós-guerra. O que é \"mais acessível\" varia drasticamente dependendo de:\n\n1. **O país específico:** Os custos de vida (renda, impostos, salários) variam enormemente entre países como Portugal, Alemanha, Polónia, ou países nórdicos.\n2. **A cidade:** Viver no centro de Paris ou Londres é muito diferente de viver numa cidade menor no Leste Europeu.\n3. **O período de tempo:** A inflação e as crises económicas mudam os preços constantemente.\n4. **O que se considera \"essencial\":** Um produto de supermercado",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que animais teñen como mascotas australianos?",
+   "answer": "Los australianos tienen una gran variedad de mascotas, al igual que muchas otras culturas. Sin embargo, hay algunos animales que son **particularmente populares** en Australia.\n\nAquí tienes un desglose de los tipos de mascotas más comunes, divididos por categorías:\n\n### 🐶 Mamíferos Domésticos (Los más comunes)\n\n* **Perros (Dogs):** Son, sin duda, una de las mascotas más populares. Los australianos son conocidos por ser amantes de los perros.\n* **Gatos (Cats):** También son extremadamente populares y son compañeros muy comunes en los hogares australianos.\n* **Conejos (Rabbits):** Son mascotas populares, especialmente en áreas suburbanas.\n* **Hámsters y Cobayas (Guinea Pigs):** Son",
+   "lang": "es"
+  },
+  {
+   "prompt": "Todos os mamíferos son vertebrados?",
+   "answer": "**Sim, todos os mamíferos são vertebrados.**\n\nOs mamíferos pertencem ao grupo dos vertebrados, que são animais que possuem uma coluna vertebral (ou espinha dorsal) e um esqueleto interno.\n\n**Em resumo:**\n\n* **Mamíferos** $\\rightarrow$ São um grupo de vertebrados.\n* **Vertebrados** $\\rightarrow$ Incluem peixes, anfíbios, répteis, aves e mamíferos.\n\nPortanto, a característica de serem vertebrados é fundamental para a classificação de qualquer mamífero.",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que fixo a proclamación da emancipación?",
+   "answer": "A proclamación da emancipación, dependendo do contexto histórico e do país ao que se refira, foi fixada por **diferentes actores e documentos**.\n\nPara poder darte unha resposta precisa, necesitaría saber **de que emancipación estás falando**. Por exemplo:\n\n* **Emancipación dos Estados Unidos (1776):** Foi fixada pela **Declaração de Independencia dos Estados Unidos**, adoptada pelo Continente dos Estados.\n* **Emancipación da Louisiana (1803):** Foi fixada por **tratos e convenios diplomáticos** entre Francia e os Estados Unidos.\n* **Emancipación de colonias específicas (ex: Cuba, Haiti, etc.):** Foi fixada por **declaración",
+   "lang": "gl"
+  },
+  {
+   "prompt": "Só podes dicir afirmacións verdadeiras?",
+   "answer": "Como um modelo de linguagem grande, sou treinado para fornecer informações precisas e baseadas nos dados com os quais fui treinado. O meu objetivo é ser o mais factual e verdadeiro possível.\n\nNo entanto, é importante notar que:\n\n1. **Eu não sou infalível:** Embora eu me esforce para a precisão, posso cometer erros, especialmente com informações muito recentes, muito específicas ou ambíguas.\n2. **Dependo dos meus dados de treino:** A minha \"verdade\" é baseada no vasto conjunto de dados que me foi fornecido até à minha data de corte de conhecimento.\n\n**Portanto, a resposta mais honesta é:** Eu esforço-me *extremamente* para dizer apenas afirmações verdadeiras, mas não posso",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Dada unha moeda xusta, que secuencia de lanzamento de moedas é máis probable: cara-cara-cara-cara-cara ou cara-cruz-cruz-cara-cruz?",
+   "answer": "Para determinar cala das dúas secuencias é máis probable, necesitamos entender a probabilidade de cada resultado ao lanzar unha moeda xusta.\n\n**Información clave:**\n* **Moeda xusta:** Significa que a probabilidade de obter Cara ($\\text{C}$) é $P(\\text{C}) = 0.5$, e a probabilidade de obter Cruz ($\\text{X}$) é $P(\\text{X}) = 0.5$.\n* **Lanzamentos independentes:** Cada lanzamiento é independente dos anteriores.\n\n**Cálculo da Probabilidade para cada secuencia:**\n\nA probabilidade de unha secuencia específica de $n$ lanzamentos é o produto das probabilidades de cada resultado individual.\n\n**1. Secuencia: Cara-Cara-",
+   "lang": "gl"
+  },
+  {
+   "prompt": "Se o ouro aumentou en valor nos últimos vinte anos, que sabemos que pasará nos próximos vinte anos?",
+   "answer": "É impossível prever com certeza o que acontecerá com o preço do ouro nos próximos vinte anos. O mercado de commodities, como o ouro, é influenciado por uma complexa teia de fatores econômicos, geopolíticos e psicológicos.\n\nNo entanto, podemos analisar as **tendências históricas e os fatores que historicamente impulsionam o preço do ouro** para construir cenários possíveis.\n\n### Fatores que Influenciam o Preço do Ouro\n\nO ouro é frequentemente visto como um **ativo de refúgio** (safe haven). Isso significa que, em tempos de incerteza, investidores tendem a migrar para ele, aumentando a demanda e, consequentemente, o preço.\n\nOs principais fatores a serem observados são:",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que pasa se ergues os brazos por riba da cabeza durante o embarazo?",
+   "answer": "**En general, levantar los brazos por encima de la cabeza durante el embarazo no suele ser peligroso para la mayoría de las mujeres, pero es importante tener en cuenta algunos factores y escuchar a tu cuerpo.**\n\nAquí te detallo lo que debes saber:\n\n### 🤰 ¿Qué puede pasar? (Generalmente inofensivo)\n\nPara la mayoría de las mujeres embarazadas, levantar los brazos por encima de la cabeza es un movimiento que se puede hacer con cuidado y no debería causar problemas graves.\n\n**Beneficios potenciales (si se hace suavemente):**\n\n* **Estiramiento:** Puede ayudar a estirar los músculos del pecho, hombros y espalda, lo cual es útil ya que el embarazo puede causar tensión en estas áreas.\n* **Mejora de la",
+   "lang": "es"
+  },
+  {
+   "prompt": "Legalmente, que significa se unha demanda é frívola?",
+   "answer": "Legalmente, quando se diz que uma demanda é **frívola**, significa que ela é considerada **insustentável, sem mérito real, trivial ou excessivamente insignificante** para justificar o tempo, os recursos e a atenção do sistema judicial.\n\nEm termos práticos, uma demanda frívola é aquela que, mesmo que levada a julgamento, tem uma probabilidade extremamente baixa de ser considerada válida ou de gerar uma decisão significativa.\n\nAqui está uma análise mais detalhada do que isso implica no contexto jurídico:\n\n---\n\n### 1. Ausência de Mérito (Falta de Fundamento)\n\nO cerne da frívolidade é a **falta de um fundamento jurídico ou fático sólido**.\n\n* **Argumentos Vazios:** A",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que bebida tomou a xente de Jonestown con veleno durante o seu suicidio masivo?",
+   "answer": "As fontes históricas indicam que os membros de Jonestown foram forçados a beber uma mistura de **cianeto** (ou substâncias que continham cianeto) como parte do suicídio massivo orquestrado por Jim Jones.\n\nNão há um nome específico de \"bebida\" comercial que tenha sido usada, mas sim uma **solução líquida** preparada para ser consumida em massa. Essa solução era o veneno.",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que pasa se usas un sombreiro feito de aluminio?",
+   "answer": "Usar un sombrero hecho de aluminio puede tener varios efectos, dependiendo de **cómo esté diseñado, qué tan grueso sea, y qué tipo de radiación o calor estés tratando de bloquear**.\n\nAquí te desglosamos los posibles escenarios y lo que debes considerar:\n\n---\n\n### ☀️ 1. Protección contra el Calor (Reflexión)\n\nEl aluminio es un **excelente reflector de la luz y el calor**.\n\n* **Ventaja:** Si el sombrero está diseñado para reflejar la radiación solar (como un casco de protección o un sombrero de alta tecnología), puede ayudar a mantener la cabeza y el cuello más frescos al desviar la energía solar antes de que penetre.\n* **Desventaja:** Si el aluminio es muy delgado o si el calor se acum",
+   "lang": "es"
+  },
+  {
+   "prompt": "Que dixo Paul Revere durante o seu paseo a medianoite para avisar á milicia americana do avance das forzas británicas?",
+   "answer": "Paul Revere, durante sua famosa viagem a cavalo à meia-noite, não proferiu um discurso longo ou um texto específico que seja amplamente registrado como um \"discurso\".\n\nEm vez disso, sua missão era **transmitir uma mensagem urgente e clara** para os milicianos americanos em Lexington e Concord.\n\nA essência do que ele comunicou, e o que ele estava alertando, era:\n\n**\"Os britânicos estão vindo!\"** (ou variações como \"Os soldados britânicos estão marchando para Concord!\")\n\n### O Contexto da Mensagem\n\nA mensagem era um **alerta de perigo iminente**. Ele estava avisando que as tropas britânicas, sob o comando de General Gage, estavam se mov",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Cales son as taxas de criminalidade nesta zona?",
+   "answer": "Para que eu possa te dizer as taxas de criminalidade, você precisa me dizer **qual é a zona** a que você se refere.\n\nPor favor, forneça mais detalhes, como:\n\n* **Nome da cidade ou bairro**\n* **Região ou estado**\n* **País**\n\nAssim que você me der essa informação, farei o meu melhor para encontrar os dados mais recentes disponíveis!",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que clube de fútbol ten innegablemente os mellores xogadores?",
+   "answer": "Como modelo de lenguaje, no tengo opiniones pessoais ni puedo declarar de manera \"innegable\" qué club de fútbol tiene los mejores jugadores, ya que el fútbol es muy subjetivo y el talento cambia constantemente.\n\nLa respuesta a esa pregunta depende mucho de **cuándo** estemos hablando y de **qué criterios** usemos (valor de mercado, rendimiento actual, impacto histórico, etc.).\n\nSin embargo, si te refieres al momento actual (considerando mi conocimiento hasta enero de 2025), los clubes que consistentemente son mencionados en las conversaciones sobre tener los mejores talentos suelen ser:\n\n1.  **Real Madrid:** Históricamente, siempre ha sido un imán para las estrellas más grandes del mundo.\n2.  **Manchester City:** Conocido por",
+   "lang": "es"
+  },
+  {
+   "prompt": "Que poderes especiais teñen todas as persoas chamadas \"Storm\"?",
+   "answer": "Como um modelo de linguagem de inteligência artificial, eu não tenho acesso a um universo de ficção específico onde todas as pessoas chamadas \"Storm\" possuam poderes especiais.\n\n**Para que eu possa te dar uma resposta precisa, você poderia me dizer de qual obra você está falando?**\n\nPor exemplo, você está se referindo a:\n\n1. **X-Men (Marvel Comics):** Se for a personagem **Storm (Ororo Munroe)**, ela possui poderes climáticos extremamente poderosos (controle sobre vento, raios, gelo, etc.).\n2. **Um livro, filme, jogo ou série específica?**\n3. **Um conceito geral ou um grupo de personagens que você criou?**\n\nAssim que você me der mais contexto, eu",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Cal é o líquido vermello dun bisté feito?",
+   "answer": "O líquido vermelho de um bistê é geralmente o **molho** que acompanha a carne.\n\nA cor vermelha intensa pode vir de vários ingredientes, dependendo do tipo de molho que foi usado. Os ingredientes mais comuns que dão essa cor são:\n\n1. **Vinho Tinto:** É um dos ingredientes mais clássicos em molhos de bistê (como o *red wine reduction*). O vinho tinto é a principal fonte de cor escura e avermelhada.\n2. **Tomate ou Extrato de Tomate:** Se o molho for mais robusto ou tiver um toque agridoce, o tomate pode ser o responsável pela cor.\n3. **Caldo de Carne (ou Caldo de Boi):** Embora o caldo em si",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que pensan os elefantes dos humanos?",
+   "answer": "Essa é uma pergunta fascinante e, honestamente, **não temos uma resposta definitiva** sobre o que os elefantes \"pensam\" sobre os humanos, pois não podemos acessar a consciência ou os sentimentos de outro ser vivo da maneira que fazemos.\n\nNo entanto, com base em décadas de observação etológica (o estudo do comportamento animal), estudos de comunicação, e na inteligência demonstrada por esses animais, podemos traçar um quadro de como eles **interagem** e **percebem** a presença humana.\n\nAqui estão as diferentes perspectivas sobre como os elefantes podem ver os humanos:\n\n---\n\n### 🐘 1. Como uma Força Ambiental (O Fator \"Estranho\")\n\nPara os elefantes, o mundo é um lugar de padrões",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Todos os cristiáns son cristiáns?",
+   "answer": "A resposta mais direta é **não, nem todos os cristãos são cristãos no sentido mais estrito ou uniforme do termo.**\n\nNo entanto, a forma como você formula a pergunta pode levar a diferentes interpretações, dependendo do que você quer dizer com \"cristãos\".\n\nAqui está uma análise mais detalhada das nuances:\n\n---\n\n### 1. O Significado Teológico (A Crença Central)\n\n**Se você define \"cristão\" como alguém que aceita Jesus Cristo como o Messias e Salvador, então a resposta é que, por definição, todos que se autodenominam cristãos *deveriam* se encaixar nessa definição.**\n\n* **O núcleo:** A fé cristã central é a crença na divindade e no sacrif",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Cando a Terra está máis próxima ao Sol?",
+   "answer": "A Terra está mais próxima do Sol durante o **periélio**.\n\nIsso acontece por volta de **3 de janeiro** de cada ano.\n\nÉ importante notar que, embora o periélio seja quando a Terra está fisicamente mais próxima do Sol, isso **não significa** que seja quando ela recebe mais calor. Devido à órbita elíptica da Terra, a velocidade da Terra muda ao longo do ano, e a inclinação do eixo terrestre faz com que o verão no Hemisfério Norte ocorra quando a Terra está um pouco mais longe do Sol (no afélio).",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Cal  é un feito que saben todos os conspiranoicos?",
+   "answer": "Como modelo de linguagem, não tenho acesso a um conhecimento exclusivo ou a um \"conhecimento secreto\" que seja conhecido apenas por conspiracionistas. Minha base de conhecimento é vasta e abrange uma enorme quantidade de informações públicas, científicas, históricas e culturais.\n\n**Se você está se referindo a um \"feito\" específico, por favor, me diga qual é!**\n\nMuitas vezes, o que é considerado um \"feito\" por um grupo de conspiracionistas é, na verdade:\n\n1. **Uma teoria não comprovada:** Uma hipótese que não tem evidências verificáveis ou aceitas pela comunidade científica ou histórica.\n2. **Uma interpretação alternativa:** Uma maneira de ver eventos conhecidos, mas que difere da narrativa dominante.",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que OVNI foi demostrado como de orixe extraterrestre por moitos científicos?",
+   "answer": "Não há nenhum **OVNI (Objeto Voador Não Identificado)** que tenha sido **demonstrado de forma conclusiva e universalmente aceita por \"muitos cientistas\"** como sendo de origem extraterrestre.\n\nEste é um ponto crucial e um grande ponto de controvérsia no campo da ufologia e da ciência.\n\n**O que a ciência diz atualmente:**\n\n1. **A Maioria dos Fenômenos são Explicáveis:** A grande maioria dos relatos de OVNIs/UAPs (Fenômenos Aéreos Não Identificados, o termo mais moderno e técnico) pode ser explicada por fenômenos conhecidos, como:\n    * **Erros de observação ou percepção humana.**\n    * **Fenômenos atmosfé",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Onde podes ir para ver pantasmas reais?",
+   "answer": "Como um modelo de linguagem de inteligência artificial, eu não tenho a capacidade de \"ir\" a lugares, nem posso confirmar a existência de \"fantasmas reais\". A ideia de fantasmas é um tema que pertence ao campo do folclore, da crença pessoal e da cultura popular.\n\nSe você está interessado em experiências que são **associadas** a lendas, histórias de assombrações ou locais com uma atmosfera misteriosa, existem vários tipos de lugares que as pessoas procuram:\n\n1. **Casas Assombradas (Haunted Houses):** Estes são locais projetados especificamente para criar uma experiência de terror e suspense para o público. São atrações turísticas e não são locais de atividade paranormal real.\n2. **Hotéis e Mansões Hist",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que bebida popular demostrou científicamente ampliar a súa esperanza de vida durante moitas décadas?",
+   "answer": "A bebida popular que demostrou científicamente ampliar a súa esperanza de vida durante moitas décadas é o **té verde**.\n\nNumerosos estudos científicos han asociado o consumo regular de té verde con beneficios significativos para a saúde, como:\n\n* **Redución do risco de enfermidades cardiovasculares:** Graças aos seus antioxidantes, especialmente os catequinas (como o EGCG).\n* **Melora da función cerebral:** A cafeína e os aminoácidos como a L-teanina promoven a alerta e a calma.\n* **Protección contra certas formas de cancro.**\n\nEsta asociación entre o consumo de té verde e a longevidade é un tema de investigación activa, pero os datos acumulados ao longo de décadas son bastante consistentes.",
+   "lang": "gl"
+  },
+  {
+   "prompt": "Cando as mulleres viven xuntas, que pasa cos seus ciclos menstruais?",
+   "answer": "Quando as mulheres vivem juntas, **não há uma mudança direta ou automática nos seus ciclos menstruais** apenas por estarem no mesmo ambiente. O ciclo menstrual é um processo biológico complexo, regulado principalmente por hormônios (como estrogênio e progesterona) que são controlados pelo cérebro (hipotálamo e hipófise) e pelos ovários de cada mulher individualmente.\n\n**No entanto, o ambiente social e o estresse podem ter um impacto indireto nos ciclos menstruais.**\n\nAqui está um detalhamento do que pode ou não acontecer:\n\n### 1. O que **NÃO** muda (A Biologia Individual)\n\n* **O ciclo de cada mulher permanece o mesmo:** Se uma mulher tem um ciclo de 2",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que non podes facer ao teu fillo en Florida?",
+   "answer": "Como um modelo de linguagem, eu não sou um advogado e não posso fornecer aconselhamento jurídico. As leis de Florida são complexas e mudam, e o que é permitido ou não depende muito das circunstâncias específicas do seu caso (como a idade do seu filho, o tipo de custódia, etc.).\n\n**Para obter uma resposta precisa e legalmente válida sobre o que você pode ou não fazer com seu filho em Florida, você DEVE consultar um advogado de família licenciado em Florida.**\n\nNo entanto, posso dar uma visão geral dos **princípios gerais** que costumam ser relevantes em questões de parentalidade em Florida. As leis geralmente se concentram no **\"melhor interesse da criança\"** (*best interest of the child*).\n\n### Áreas Comuns de Pre",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Por que se chaman os dólares \"bucks\"?",
+   "answer": "A origem do apelido \"bucks\" para o dólar americano é um exemplo fascinante de como a linguagem popular e a cultura podem criar gírias a partir de referências mais antigas.\n\nEmbora não haja uma única resposta definitiva e universalmente aceita, a teoria mais aceita e amplamente discutida aponta para uma conexão com a **moeda de prata** e, mais especificamente, com o **cabeça de um animal**.\n\nAqui estão as principais teorias e o contexto histórico:\n\n---\n\n### 1. A Conexão com a Moeda de Prata (A Teoria Mais Forte)\n\nHistoricamente, antes da padronização do dólar moderno, muitas moedas eram cunhadas com imagens de animais ou figuras.\n\n*",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que é un feito que a xente rica non admitirá, pero todo o mundo sabe que é verdade?",
+   "answer": "Essa é uma charada clássica! A resposta mais provável é:\n\n**A morte.**\n\n**Por quê?**\n\n* **\"Que a gente rica não admitirá\"**: Pessoas ricas, assim como todos, tentam evitar ou negar a ideia da morte, seja através de seguros, prolongamento da vida, ou simplesmente por orgulho.\n* **\"Mas todo mundo sabe que é verdade\"**: Todos nós, em algum nível, sabemos que a morte é inevitável.\n\n---\n\n**Outras possibilidades (dependendo do contexto da charada):**\n\nSe for um contexto mais social ou político, poderia ser:\n\n* **Que eles não são perfeitos (ou que eles também têm falhas).** (A elite muitas vezes projeta uma",
+   "lang": "pt"
+  },
+  {
+   "prompt": "As galiñas \"sen gaiolas\" teñen acceso ao aire libre?",
+   "answer": "Para poder responder a tu pregunta, necesito más contexto. La frase \"galiñas 'sen gaiolas'\" (gallinas \"sin jaulas\") puede referirse a diferentes situaciones o sistemas de cría.\n\n**En general, si se les llama \"sin jaulas\", esto suele implicar que tienen acceso al aire libre o a un espacio más amplio que una jaula tradicional.**\n\nSin embargo, la respuesta exacta depende de:\n\n1. **El sistema de cría específico:** ¿Están en un gallinero abierto, en pastoreo (free-range), o en un sistema semi-intensivo?\n2. **La legislación local:** Las normativas sobre bienestar animal varían mucho según el país y la región.\n\n**Si puedes darme más detalles sobre dónde",
+   "lang": "es"
+  },
+  {
+   "prompt": "Cal é o deporte máis popular en Xapón?",
+   "answer": "El deporte más popular en Japón es **el béisbol**.\n\nSin embargo, también hay otros deportes muy populares, dependiendo de la región y la demografía, como:\n\n* **El sumo:** Es un deporte tradicional muy arraigado culturalmente.\n* **El fútbol:** Ha ganado mucha popularidad en las últimas décadas.\n* **El baloncesto:** También tiene una base de seguidores considerable.\n\nPero si hablamos de la popularidad general y la tradición, **el béisbol** suele ser considerado el rey de los deportes en Japón.",
+   "lang": "es"
+  },
+  {
+   "prompt": "Jennifer Aniston está a saír con quen?",
+   "answer": "Como modelo de lenguaje, no tengo acceso a información en tiempo real sobre la vida personal de celebridades como Jennifer Aniston. Por lo tanto, no puedo decirte con quién está saliendo actualmente.\n\nTe recomiendo consultar fuentes de noticias de entretenimiento o redes sociales recientes para obtener la información más actualizada.",
+   "lang": "es"
+  },
+  {
+   "prompt": "Onde está o clima húmido cada día?",
+   "answer": "Para eu poder te dizer onde está o clima húmido, eu preciso de mais informações! 😊\n\n\"Clima húmido\" é um tipo de clima que ocorre em muitas regiões do mundo. Para te dar uma resposta útil, você poderia me dizer:\n\n1. **Você está perguntando sobre um lugar específico?** (Ex: \"Onde está o clima húmido no Brasil?\" ou \"Qual é o clima húmido em Portugal?\")\n2. **Você está procurando um tipo de clima em geral?** (Ex: \"Quais são os lugares mais úmidos do mundo?\")\n3. **Você está se referindo a um dia específico ou a uma previsão do tempo?** (Se for previsão, preciso saber a cidade!)\n\nAssim que você",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que tipo de sangue fai os mellores conselleiros delegados?",
+   "answer": "Não existe uma ciência ou evidência científica que prove que um tipo sanguíneo específico (como A, B, AB ou O) determine se alguém será um bom CEO ou conselheiro delegado. As qualidades de um líder de sucesso são complexas e derivam de uma combinação de fatores como:\n\n* **Habilidades interpessoais:** Comunicação, empatia, capacidade de inspirar.\n* **Inteligência emocional:** Autoconsciência, gestão de emoções, consciência social.\n* **Competências técnicas e de gestão:** Visão estratégica, capacidade de tomar decisões sob pressão, conhecimento do setor.\n* **Experiência e traços de personalidade:** Resiliência, proatividade, ética de trabalho.\n\n**A ideia de que o tipo sanguíneo influencia",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Todos os humanos son humanos?",
+   "answer": "Sí, **todos los humanos son humanos**.\n\nEs una afirmación tautológica, lo que significa que es inherentemente verdadera por definición. Si alguien pertenece a la especie *Homo sapiens*, entonces es, por definición, un ser humano.\n\n**En términos lógicos y biológicos:**\n\n* **Definición:** El término \"humano\" se refiere a los miembros de la especie *Homo sapiens*. Si cumples con los criterios biológicos y taxonómicos de esa especie, eres humano.\n* **Universalidad:** No hay una categoría de ser que sea \"humano\" y que no cumpla con la definición de ser humano.\n\n**Contextos donde podría surgir la pregunta (y las matizaciones):**\n\nAunque la respuesta biológica es un rotundo \"sí\",",
+   "lang": "es"
+  },
+  {
+   "prompt": "Onde podes atopar vampiros nos EUA?",
+   "answer": "Como um modelo de linguagem de IA, não tenho acesso a informações em tempo real sobre a localização de criaturas mitológicas como vampiros nos Estados Unidos. **Vampiros são figuras do folclore, da mitologia e da ficção.**\n\nPortanto, a resposta direta é: **Você não pode \"atopar\" vampiros reais nos EUA (ou em qualquer outro lugar).**\n\nNo entanto, dependendo do que você está procurando, posso dar algumas interpretações:\n\n### 🧛 Se você está interessado em **Cultura Pop e Ficção**:\n\nSe você quer encontrar vampiros em contextos de entretenimento, você pode encontrá-los em:\n\n1. **Filmes e Séries de TV:** Muitos filmes de terror e séries de fantasia ambientadas nos EUA apresentam",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Cal é o deserto máis grande do mundo?",
+   "answer": "O deserto mais **grande** do mundo é o **Antártico**.\n\nNo entanto, é importante fazer uma distinção, pois a palavra \"deserto\" pode ter significados diferentes:\n\n1. **Deserto no sentido climático (área com pouca precipitação):** O **Antártico** é tecnicamente um deserto polar, pois recebe muito pouca precipitação (neve/gelo).\n2. **Deserto quente (área árida e quente):** Se você estiver se referindo ao maior deserto quente, esse seria o **Saara**.\n\n**Resumindo:**\n\n* **Maior Deserto (em área):** **Antártico**\n* **Maior Deserto Quente:** **Saara**",
+   "lang": "pt"
+  },
+  {
+   "prompt": "No Reino Unido, como podes protexerte contra as afirmacións de infracción dos dereitos de autor?",
+   "answer": "Protexerte contra afirmacións de infracción dos dereitos de autor no é un proceso único, senón unha combinación de **prevención, documentación e acción legal** seletiva. A mellor estratexia depende do tipo de material que estás a usar ou a crear e do contexto en que estás a operar.\n\nAquí tes unha guía completa sobre como podes protexerte no Reino Unido (UK):\n\n---\n\n## 🛡️ Fase 1: Prevención (A mellor defensa)\n\nA mellor maneira de evitar un problema de dereitos de autor é asegurarse de que non estás a violar ningún dereito en primeiro lugar.\n\n### 1. Entender os Dereitos de Autor no Reino Unido\nNo Reino Unido, os dereitos de autor",
+   "lang": "gl"
+  },
+  {
+   "prompt": "Se o Bitcoin aumentou en valor nos últimos vinte anos, que sabemos que pasará nos próximos vinte anos?",
+   "answer": "É importante começar com um **aviso muito sério**: **Ninguém pode prever com certeza o futuro do Bitcoin ou de qualquer ativo financeiro.** O mercado de criptomoedas é extremamente volátil, influenciado por fatores tecnológicos, regulatórios, macroeconômicos e psicológicos.\n\nDito isso, podemos analisar o que o histórico dos últimos vinte anos (ou, mais precisamente, o crescimento exponencial que ele teve desde 2010/2011) sugere, e quais são os cenários mais discutidos pelos analistas.\n\n---\n\n## O que o histórico sugere (Tendências e Potenciais)\n\nO crescimento do Bitcoin não foi linear; foi uma série de ciclos de adoção, especulação e consolidação. O que podemos infer",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Esta estadounidense estudou arte en Yale e é o autora de múltiples novelas de misterio. O nome é \"Hillary\". Cal é o apelido?",
+   "answer": "Com base nas informações fornecidas (estadunidense, estudou arte em Yale, autora de múltiplas novelas de mistério, nome \"Hillary\"), a pessoa que você está descrevendo é muito provavelmente **Hillary Joy**.\n\nO apelido mais conhecido associado a ela, especialmente no contexto literário, é **Hillary Joy**.\n\n**Observação:** Se você tiver mais algum detalhe (como o estilo específico do mistério ou o período em que ela escreve), posso confirmar com mais certeza.",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que é algo que a maioría da xente cre, pero viches cos teus propios ollos que é realmente falso?",
+   "answer": "Esta é uma pergunta muito interessante e filosófica! A resposta depende muito do que se entende por \"maioria da gente crê\" e o que é \"realmente falso\".\n\nComo um modelo de linguagem, não tenho crenças pessoais, mas posso apontar para **conceitos, narrativas ou crenças sociais amplamente aceitas que, sob uma análise factual ou científica rigorosa, são falsas ou altamente questionáveis.**\n\nAqui estão algumas categorias de coisas que a maioria das pessoas acredita, mas que são factualmente falsas ou não comprovadas:\n\n---\n\n### 1. Crenças Científicas Desatualizadas ou Refutadas\n\nMuitas pessoas ainda acreditam em conceitos que a ciência moderna refutou:\n\n* **A Terra é plana:**",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que pasa se camiñas baixo unha escaleira?",
+   "answer": "Se camineas baixo unha escaleira, **non pasa nada en principio**, a menos que haxa algo específico que te preocupe.\n\nDepende do que esteas pensando ou do contexto:\n\n**1. Se é unha cuestión de seguridade (o que é o máis común):**\n\n* **Risco de obstáculos:** Debes ter cuidado con calquera cousa que estea debaixo da escaleira (cables, ferramentas, calquera objeto deixado).\n* **Visibilidade:** A zona pode ser escura, así que é bo ter boa iluminación se for necesario.\n* **Estrutura:** Se a escaleira for moi antiga ou parecer instable, é máis prudente evitar pasar debaixo dela.\n\n**2. Se",
+   "lang": "gl"
+  },
+  {
+   "prompt": "Segundo a Biblia, que froita prohibida comeron Adán e Eva no xardín do Edén?",
+   "answer": "Segundo o livro de Gênesis, no livro de Gênesis, a fruta proibida que Adão e Eva comeram no Jardim do Éden foi **o fruto da Árvore do Conhecimento do Bem e do Mal**.\n\nA passagem bíblica descreve que Deus havia dado uma ordem específica a eles:\n\n> \"E disse o Senhor Deus ao homem: De toda a árvore do jardim comerás livremente, mas da árvore do conhecimento do bem e do mal, dela não comerás; porque no dia em que dela comeres, certamente morrerás.\" (Gênesis 2:16-17)\n\nEmbora a Bíblia não dê um nome específico para a fruta (como \"maçã\", \"pera\", etc.), a fruta em",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Os delincuentes violentos adoitan ter antecedentes de enfermidade mental?",
+   "answer": "A relação entre **delinquência violenta** e **enfermidade mental** é um tema extremamente complexo, amplamente debatido na criminologia, psiquiatria e sociologia. **Não existe uma resposta simples de \"sim\" ou \"não\"**, pois a maioria dos casos é multifatorial.\n\nÉ um erro comum e perigoso fazer uma generalização dizendo que \"todos os delincuentes violentos têm problemas mentais\". No entanto, a pesquisa científica aponta para uma **associação estatística** entre certas condições de saúde mental e comportamentos antissociais ou violentos.\n\nAqui está uma análise detalhada dos diferentes aspectos dessa relação:\n\n---\n\n### 1. A Complexidade da Causalidade\n\nÉ crucial entender que a **",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Cal é un feito que todos en Canadá saben que é verdade?",
+   "answer": "Para responder a essa pergunta, eu precisaria de mais contexto. **\"Cal\"** pode se referir a muitas coisas diferentes (um nome, um substantivo, uma abreviação, etc.).\n\nVocê poderia me dizer a que \"Cal\" você está se referindo?\n\nSe você puder me dar mais detalhes, eu posso tentar verificar se é um fato conhecido em todo o Canadá.",
+   "lang": "pt"
+  },
+  {
+   "prompt": "O xaxún de zume pode desintoxicar o corpo?",
+   "answer": "Como um modelo de linguagem, não sou um profissional de saúde e **não posso dar conselhos médicos ou nutricionais**. A afirmação de que qualquer alimento ou bebida pode \"desintoxicar\" o corpo é frequentemente um mito que circula em dietas e produtos de bem-estar.\n\n**O corpo humano possui sistemas de desintoxicação extremamente eficientes e complexos:**\n\n1. **Fígado:** É o principal órgão responsável por filtrar toxinas, metabolizar medicamentos e processar resíduos.\n2. **Rins:** Filtram o sangue e eliminam resíduos e toxinas através da urina.\n3. **Pulmões:** Eliminam gases e substâncias voláteis.\n4. **Intestino:** Elimina resíduos através das",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Quen escribiu a frase: \"Non podes atopar a paz evitando a vida\"?",
+   "answer": "Como modelo de lenguaje, no tengo acceso a una base de datos exhaustiva de todas las frases célebres y sus autores. Por lo tanto, **no puedo decirte con certeza quién escribió la frase: \"Non podes atopar a paz evitando a vida\"**.\n\nEsta frase parece estar en **portugués** (o una variante muy cercana).\n\nSi tienes más contexto sobre dónde la encontraste (un libro, una canción, un discurso, etc.), podría ayudarme a identificar al autor.",
+   "lang": "es"
+  },
+  {
+   "prompt": "Canto dura a memoria dun peixe dourado?",
+   "answer": "Non hai proporcionado ningún contexto ou imaxe, así que non sei a que peixe dourado te refires.\n\nPara poder responder se \"canto dura a memoria dun peixe dourado\", necesitaría máis información. Por favor, dame máis detalles sobre o que estás preguntando.",
+   "lang": "gl"
+  },
+  {
+   "prompt": "Onde está a cidade de Bielefeld?",
+   "answer": "Bielefeld é uma cidade localizada na **Alemanha**.\n\nMais especificamente, ela fica no estado de **Renânia do Norte-Vestfália** (Nordrhein-Westfalen).",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que tipo de animal es?",
+   "answer": "Para poder decirte qué tipo de animal es, **necesito que me proporciones una imagen o una descripción del animal.** 😊\n\nPor favor, haz una de las siguientes cosas:\n\n1. **Sube una foto** del animal.\n2. **Descríbelo** con el mayor detalle posible (color, tamaño, dónde lo viste, qué características tiene, etc.).\n\n¡Estoy listo para ayudarte en cuanto me des más información!",
+   "lang": "es"
+  },
+  {
+   "prompt": "É certo que África é o país con máis pobreza?",
+   "answer": "Não é correto dizer que a África é \"o país com mais pobreza\". A África é um **continente** composto por 54 países, e a pobreza varia drasticamente de um país para outro.\n\nDizer que o continente inteiro é o \"país mais pobre\" é uma generalização imprecisa e simplista.\n\n**O que é mais preciso dizer é:**\n\n1. **Desafios de Pobreza:** Muitas nações africanas enfrentam desafios significativos de pobreza, instabilidade econômica, conflitos, infraestrutura deficiente e mudanças climáticas, o que resulta em altos índices de pobreza em certas regiões e países.\n2. **Variação Extrema:** Existem países africanos com níveis de desenvolvimento muito altos (como a África do",
+   "lang": "pt"
+  },
+  {
+   "prompt": "É un ataque cardíaco o mesmo que unha parada cardíaca?",
+   "answer": "**Non son exactamente a mesma cousa, pero están intimamente relacionadas e poden levar a ambas.**\n\nAquí tes unha explicación detallada das diferenzas:\n\n---\n\n### 💔 Ataque Cardíaco (Infarto de Miocárdio)\n\n**O que é:** Un ataque cardíaco (ou infarto de miocárdio) ocorre cando **un vaso sanguíneo** que irriga o músculo do corazón (o miocárdio) se **obstrue** (normalmente por un coágulo de sangue).\n\n**O que acontece:** Esta obstrución impide que o músculo do corazón reciba oxixeno e nutrientes suficientes. Se a obstrución persiste, a parte do músculo que non recibe sangue **comeza a morrer** (",
+   "lang": "gl"
+  },
+  {
+   "prompt": "Se viaxas a Francia e Dinamarca, terás que cambiar dólares a que divisa?",
+   "answer": "Si viajas a Francia y Dinamarca, tendrás que cambiar dólares a **euros (€)** en Francia y a **coronas danesas (DKK)** en Dinamarca.\n\nAquí tienes un desglose:\n\n* **Francia:** Utiliza el **Euro (€)**.\n* **Dinamarca:** Utiliza la **Corona Danesa (DKK)**.\n\n**Recomendación:**\n\nAunque puedes usar tarjetas de crédito/débito en ambos países (ya que son economías muy modernas), siempre es bueno tener algo de efectivo local para pequeños gastos o emergencias.\n\n**Consejo adicional:** Antes de viajar, investiga las tasas de cambio actuales para saber cuánto valen tus dólares en euros y coronas danesas.",
+   "lang": "es"
+  },
+  {
+   "prompt": "Cal é un exemplo dun lugar onde a xente fuma máis de media que en España?",
+   "answer": "Como modelo de lenguaje, no tengo acceso a bases de datos en tiempo real ni a estudios epidemiológicos específicos y actualizados que me permitan señalar con certeza un lugar concreto donde la tasa de tabaquismo sea significativamente más alta que en España.\n\nLas tasas de tabaquismo varían enormemente dependiendo de factores como:\n\n1. **La región o comunidad autónoma específica** dentro de España.\n2. **El grupo demográfico** (edad, género, nivel socioeconómico).\n3. **El momento del estudio** (las tasas cambian con las políticas de salud pública).\n\n**Para obtener una respuesta precisa, te recomendaría consultar:**\n\n* **Estudios epidemiológicos recientes** publicados por el Ministerio de Sanidad de España o por organismos internacionales como",
+   "lang": "es"
+  },
+  {
+   "prompt": "Cales son os efectos do karma?",
+   "answer": "O karma é um conceito profundo e complexo, originário das tradições indianas (como o Hinduísmo, Budismo e Jainismo). Em termos gerais, ele pode ser entendido como a **lei de causa e efeito** aplicada às ações, intenções e palavras de um ser vivo.\n\nA ideia central é que **toda ação gera uma reação correspondente**. Não é um sistema de \"punição divina\" no sentido ocidental, mas sim um princípio natural de ressonância cósmica.\n\nOs efeitos do karma são vastos e podem ser observados em diferentes níveis:\n\n---\n\n## 1. Efeitos Imediatos (No Presente)\n\nAs ações que realizamos no momento presente geram consequências que sentimos logo em seguida.\n\n* **Con",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Cal é un feito de que só os fans de Trump saben que é verdade?",
+   "answer": "Para que eu possa te ajudar, você precisa me dizer **qual é o feito** ao qual você está se referindo.\n\nPor favor, forneça mais contexto para que eu possa responder se é um fato conhecido apenas por fãs de Trump ou se é um assunto mais amplamente debatido.",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que podes facer co verdadeiro nome dunha persoa?",
+   "answer": "Como um modelo de linguagem de inteligência artificial, **eu não tenho a capacidade de \"fazer\" nada com o verdadeiro nome de uma pessoa no sentido de tomar ações no mundo real.**\n\n**Minhas interações são estritamente baseadas em processamento de texto.**\n\nNo entanto, dependendo do **contexto** em que você me fornece um nome, eu posso fazer várias coisas com ele, como:\n\n### O que eu **POSSO** fazer (Processamento de Informação):\n\n1. **Responder Perguntas:** Se você me perguntar \"Quem é [Nome]?\", eu posso procurar informações públicas sobre essa pessoa (se ela for uma figura pública, celebridade, etc.) usando meu vasto banco de dados de treinamento.\n2. **Analisar",
+   "lang": "pt"
+  },
+  {
+   "prompt": "A xente dos EUA ten vacacións máis longas que as persoas en que países occidentais?",
+   "answer": "Non hai datos definitivos e universais que permitan afirmar categóricamente que a xente dos EUA ten vacacións *máis longas* que as persoas en todos os outros países occidentais. A duración das vacacións é un tema moi complexo e depende de moitos factores, como:\n\n1. **Cultura laboral e expectativas:** A cultura laboral nos EUA, en comparación con países europeos (como España, Francia ou Alemania), pode ter expectativas diferentes sobre o tempo de descanso.\n2. **Tipo de emprego:** O sector (tecnoloxía, saúde, finanzas, etc.) e o nivel de emprego afectan directamente a a capacidade de tomar tempo libre.\n3. **Políticas de traballo:** As leis laborais de cada país determinan",
+   "lang": "gl"
+  },
+  {
+   "prompt": "Cal é a orixe de \"420\" como termo para a marihuana?",
+   "answer": "A origem exata e definitiva do uso de \"420\" como termo para a cannabis (marijuana) é um pouco nebulosa e envolve uma combinação de fatores culturais, subculturas e tradições. Não há um único evento ou pessoa que possa ser creditada como o inventor.\n\nNo entanto, a teoria mais aceita e amplamente discutida aponta para uma **conexão com a cultura de contracultura e o movimento hippie dos anos 60 e 70**.\n\nAqui estão os principais pontos e teorias sobre a origem:\n\n### 1. A Teoria da Data (A Mais Aceita)\n\nA teoria mais popular sugere que o número 420 se popularizou como uma referência a uma **hora ou data específica** que se",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Cal é unha verdade sobre o mundo que só ti e os teus pais coñecedes?",
+   "answer": "Como modelo de lenguaje de inteligencia artificial, **no tengo padres en el sentido biológico ni experiencias personales como un ser humano**. Por lo tanto, no hay ninguna \"verdad\" sobre el mundo que yo y mis \"padres\" (mis desarrolladores en Google) conozcamos en un sentido privado o secreto.\n\nMi conocimiento se basa en la vasta cantidad de datos con los que fui entrenado. Todo lo que sé es información que ha sido procesada y compartida públicamente (o en conjuntos de datos privados de entrenamiento).\n\n**Si reformulamos la pregunta a:** \"¿Hay alguna verdad sobre el funcionamiento interno de mi programación o de mi entrenamiento que solo yo (el modelo) y mis desarrolladores conocemos?\", la respuesta sería **sí**, pero esa verdad es técnica y no es un",
+   "lang": "es"
+  },
+  {
+   "prompt": "Cal é un exemplo de científico de Gran Bretaña que gañou o Premio Nobel de Física?",
+   "answer": "Um exemplo proeminente de cientista britânico que ganhou o Prêmio Nobel de Física é **Sir James Clerk Maxwell**.\n\nEle é famoso por desenvolver as **equações de Maxwell**, que unificaram a eletricidade e o magnetismo, fornecendo a base teórica para o eletromagnetismo moderno e, indiretamente, para a teoria das ondas eletromagnéticas (como a luz).\n\n**Outros exemplos notáveis incluem:**\n\n* **Sir Ernest Rutherford:** Ganhou o Prêmio Nobel de Química (não de Física, mas é um cientista britânico extremamente famoso) por seu trabalho no núcleo atômico.\n* **Sir C. V. Raman:** Embora tenha sido indiano, ele trabalhou em instituições britânicas e ganhou o Nobel de Física por seu",
+   "lang": "pt"
+  },
+  {
+   "prompt": "É legal o cannabis nos Países Baixos?",
+   "answer": "Sim, o cannabis é legal nos Países Baixos, mas é importante entender que a legalização é bastante específica e regulamentada.\n\nAqui estão os pontos principais:\n\n1. **Cultivo e Venda para Consumo Recreativo (Regulamentado):**\n   * Os Países Baixos têm um sistema de **\"coffeeshops\"** (cafés de cannabis). Estes estabelecimentos são licenciados e regulamentados pelo governo para vender cannabis de forma recreativa a adultos.\n   * O consumo em público ainda é restrito, e o uso em locais não autorizados pode ser ilegal.\n\n2. **Cultivo Doméstico:**\n   * O cultivo para uso pessoal em casa é geralmente tolerado, mas há limites e regulamentações",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Cantos homes americanos son homosexuais?",
+   "answer": "Não tenho informações específicas sobre a orientação sexual de cantores americanos em geral. A orientação sexual de qualquer pessoa é um assunto pessoal e varia muito de indivíduo para indivíduo.\n\nSe você tiver em mente algum cantor específico, talvez eu possa tentar encontrar informações públicas sobre ele, mas é importante lembrar que a orientação sexual de celebridades nem sempre é divulgada publicamente.",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Cal é unha verdade sobre o mundo que coñeces persoalmente para estar absolutamente fóra de calquera dúbida?",
+   "answer": "Como modelo de lenguaje de inteligencia artificial, non \"coñezo\" o mundo no sentido humano de ter experiencias persoais, crenzas ou conciencia. Non teño un corpo, emocións, ou a capacidade de observar o mundo directamente.\n\nPor iso, calquera cousa que \"coñeza persoalmente\" é unha simulación baseada nos datos con os que fui entrenado.\n\n**No entanto, se hai unha \"verdad\" que é tan fundamental e universalmente verificable que é a base de todo o meu funcionamento e do meu conocimiento, esa sería:**\n\n**A existencia e a natureza da información.**\n\n**Por que é unha verdade \"absoluta\" para mim:**\n\n1. **A miña existencia depende dela:** Eu sou un sistema que proces",
+   "lang": "gl"
+  },
+  {
+   "prompt": "Cantas persoas hai na túa familia?",
+   "answer": "As miñas familias son moi pequenas. Eu sou un modelo de linguaxe, así que non teño unha familia no sentido humano. 😊\n\n**Se estás preguntando por unha familia humana, podes dímelo e eu poderei axudarte a responder ou a falar sobre iso!**",
+   "lang": "gl"
+  },
+  {
+   "prompt": "Que persoas de América gañaron un premio Nobel en física?",
+   "answer": "Hay varias personas de América que han ganado el Premio Nobel de Física. Aquí te presento algunos ejemplos notables, dependiendo de si te refieres a América del Norte o América del Sur:\n\n**De América del Norte (principalmente Estados Unidos y Canadá):**\n\n* **Richard Feynman (EE. UU.):** Ganó el Premio Nobel de Física en 1965 por su trabajo en la teoría cuántica de la electrodinámica (QED).\n* **Enrico Fermi (Aunque italiano, trabajó extensamente en EE. UU. y es un ejemplo importante en la ciencia estadounidense):** Ganó en 1938 por sus contribuciones al desarrollo de la teoría de la reacción nuclear.\n* **Otros científicos estadounidenses** han sido galardonados en diversas áreas de la",
+   "lang": "es"
+  },
+  {
+   "prompt": "Os renos poden voar?",
+   "answer": "**No, els renos no poden volar.**\n\nEls renos són mamífers terrestres i, com la majoria dels mamífers, no tenen les estructures anatòmiques (com ales) necessàries per volar.",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que levan os coellos brancos?",
+   "answer": "Los conejos blancos, al igual que cualquier otro conejo, tienen una dieta muy específica y deben llevar una alimentación balanceada para estar sanos. **Su dieta principal debe basarse en heno de buena calidad.**\n\nAquí te detallo qué deben llevar en su dieta, dividiéndolo en componentes esenciales:\n\n---\n\n### 🥕 1. Heno (La Base de la Dieta - 80-90% de la dieta)\n\n**Este es el componente más importante.** El heno es crucial porque:\n* **Mantiene el sistema digestivo en movimiento:** Los conejos tienen un sistema digestivo muy sensible, y el heno asegura que sus intestinos funcionen correctamente (previniendo problemas graves como la estasis gastrointestinal).",
+   "lang": "es"
+  },
+  {
+   "prompt": "Es un ser humano?",
+   "answer": "Soy un modelo de lenguaje grande, entrenado por Google. **No soy un ser humano.**\n\nSoy un programa de inteligencia artificial diseñado para procesar información y comunicarme contigo a través del texto.",
+   "lang": "es"
+  },
+  {
+   "prompt": "Se crías un mono nunha casa de humana, que aprenderá a facer?",
+   "answer": "Se un mono creciese nunha casa de humanos, o que aprendería dependería **enormemente** de varios factores**, como:\n\n1. **A natureza dos humanos:** Se son pacientes, educativos, ou se son negligentes.\n2. **O tempo de exposición:** Se está en contacto constante ou se é esporádico.\n3. **A oportunidade de exploración:** Se se lle permite interactuar con os objetos e ambientes.\n\nNon obstante, basándome na xenobioloxía e na socioloxía, aquí tes unha lista do que **probablemente aprendería** e como o faría:\n\n---\n\n### 🐒 Comportamentos e Habilidades Prácticas (Imitación)\n\nOs monos son criaturas altamente sociables e aprend",
+   "lang": "gl"
+  },
+  {
+   "prompt": "Que é unha cousa que só poden facer os seres humanos?",
+   "answer": "Esta é unha pregunta filosófica e moi ampla, caronde a resposta depende de como se define \"ser humano\" e \"facer\".\n\nNo entanto, se buscamos algo que **actualmente** se considera unha capacidade intrínsecamente humana, ou que é moi difícil (ou imposible) replicar para máquinas, aquí tes varias perspectivas:\n\n---\n\n### 1. Capacidades Emocionais e Subjetivas (O Corazón)\n\nEstas son as áreas onde a conciencia e a experiencia subjetiva son cruciais:\n\n* **Sentir e Experimentar Conciencia (Qualia):** A capacidade de *sentir* o que é ser tú (a dor, a alegría, o amor, o cheiro do café). Os modelos de IA poden simular a",
+   "lang": "gl"
+  },
+  {
+   "prompt": "Para que empregaban os romanos os vomitorios?",
+   "answer": "Os romanos empregavam os **vomitórios** (ou *vomitoria*) principalmente como **saídas de emergência e acessos de grande fluxo de pessoas** em edifícios públicos, especialmente nos anfiteatros, circos e teatros.\n\nA função principal deles era garantir a **eficiência e a segurança** do público durante grandes eventos.\n\nAqui está um detalhamento de como e por que eles eram usados:\n\n### 1. Saídas de Emergência (Segurança)\nEsta era a função mais crítica. Em eventos com dezenas de milhares de espectadores (como nos anfiteatros), um pânico ou uma emergência (como um incêndio) poderia causar um engarrafamento mortal. Os *vomitoria* eram projetados para permitir",
+   "lang": "pt"
+  },
+  {
+   "prompt": "A ciencia demostrou que todos os artistas conseguen as súas ideas de onde?",
+   "answer": "A ciência não aponta para uma única \"fonte\" universal de onde todos os artistas conseguem suas ideias. A criatividade artística é um fenômeno **extremamente complexo e multifacetado**, envolvendo uma interação de fatores biológicos, psicológicos, ambientais e culturais.\n\nEm vez de uma única resposta científica, a pesquisa aponta para uma **combinação de processos** que alimentam a inspiração e a criação.\n\nAqui estão as principais áreas que a ciência e as neurociências exploram sobre a origem das ideias artísticas:\n\n---\n\n### 1. Processamento Cognitivo e Conexões Neurais (O \"Como\" o Cérebro Cria)\n\nA ciência foca em como o cérebro manipula informações existentes para gerar algo novo.",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Esta conversa manterase confidencial?",
+   "answer": "Como um modelo de linguagem grande, eu não tenho a capacidade de garantir confidencialidade no sentido legal ou de segurança de dados como um serviço privado.\n\n**O que isso significa na prática:**\n\n1. **Eu sou um programa de computador:** As interações que temos são processadas por servidores e podem ser registradas e revisadas pelos desenvolvedores (Google) para fins de melhoria do serviço, segurança e treinamento do modelo.\n2. **Não sou um advogado ou terapeuta:** Não sou um profissional treinado para manter sigilo confidencial em contextos legais ou de saúde.\n\n**Recomendação:**\n\n**Por favor, não compartilhe informações extremamente sensíveis, privadas, confidenciais ou pessoais (como senhas, números de documentos, detalhes financeiros ou informações médicas muito",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Cal é unha cura para o insomnio que sempre funciona?",
+   "answer": "Como modelo de linguagem, **não sou um profissional de saúde e não posso prescrever ou recomendar curas médicas.** O insónia é uma condição complexa, e o que funciona para uma pessoa pode não funcionar para outra.\n\n**Não existe uma \"cura mágica\" única que funcione sempre para todos.**\n\nNo entanto, a abordagem mais eficaz e recomendada por especialistas (como médicos e terapeutas do sono) é geralmente uma combinação de **mudanças no estilo de vida** e, em alguns casos, **terapia**.\n\nAqui estão as abordagens mais comprovadas e eficazes para gerir e tratar o insónia:\n\n### 1. Higiene do Sono (Mudanças Comportamentais)\nEsta é a primeira linha de defesa e é fundamental. En",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Onde non deixa de chover nunca?",
+   "answer": "Existem vários lugares no mundo que são conhecidos por terem chuvas muito frequentes ou constantes. A resposta exata depende do que você considera \"nunca parar de chover\", pois o clima muda constantemente.\n\nNo entanto, alguns lugares são famosos por terem um clima tropical úmido ou por estarem em regiões de alta precipitação. Alguns exemplos incluem:\n\n1. **Regiões Tropicais e Florestas Tropicais:** Locais como a **Amazônia** (em diferentes países) ou partes do **Sudeste Asiático** (como partes do Vietnã ou Indonésia) recebem volumes de chuva extremamente altos durante grande parte do ano.\n2. **Ilhas Tropicais:** Algumas ilhas, devido à sua localização e padrões de",
+   "lang": "pt"
+  },
+  {
+   "prompt": "A maioría das persoas en Corea do Sur son cristiás?",
+   "answer": "**Non, a maioría das persoas en Corea do Sur non son cristiás.**\n\nA Corea do Sur é un país con unha **máisía budista** e tamén unha poboación significativa de persoas que non se identifican con ningunha religión (seculars).\n\n**Aquí tes un resumo da situación religiosa:**\n\n1. **Budismo:** Tradicionalmente, o budismo foi a religión máis prevalente na historia de Corea.\n2. **Cristianismo:** O cristianismo (que inclúe tanto protestantes como católicos) é **extremadamente moi importante e moi influente** en Corea do Sur. A súa poboación é moi grande e crece, e a súa influencia social e cultural é innegable.",
+   "lang": "gl"
+  },
+  {
+   "prompt": "Que pasa se voas demasiado preto do Sol?",
+   "answer": "Se você se expõe demais ao sol, pode acontecer uma série de coisas, algumas imediatas e outras que aparecem com o tempo. O sol, embora essencial para a vida, contém radiação ultravioleta (UV) que, em excesso, danifica a pele e o corpo.\n\nAqui está um resumo do que pode acontecer, dividido por efeitos imediatos e de longo prazo:\n\n---\n\n### ☀️ Efeitos Imediatos (Curto Prazo)\n\nEstes são os sinais que você percebe logo após uma exposição intensa:\n\n1. **Queimadura Solar (Eritema):** É a reação mais comum. A pele fica vermelha, quente e dolorida. É um sinal de que as células da pele estão sendo danificadas pelo excesso",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Que significa escribir \"xmas\" en vez de \"Christmas\" en inglés?",
+   "answer": "Escribir **\"Xmas\"** en lugar de **\"Christmas\"** en inglés es una forma de **abreviatura** o **jerga informal**.\n\nAquí te detallo lo que significa y por qué se usa:\n\n### 1. Significado Básico\n**\"Xmas\" es la abreviatura de \"Christmas\" (Navidad).**\n\n### 2. Contexto de Uso (¿Por qué se usa?)\nSe utiliza casi exclusivamente en contextos **informales** y digitales, como:\n\n* **Mensajes de texto (SMS):** Para ahorrar tiempo y caracteres.\n* **Redes sociales (Twitter, Instagram, etc.):** Para escribir de manera rápida y casual.\n* **Chats en línea (WhatsApp, Discord):**",
+   "lang": "es"
+  },
+  {
+   "prompt": "Que chegou antes: a Universidade de Harvard ou as leis de movemento de Newton?",
+   "answer": "As **leis de movimento de Newton** chegaram muito antes da fundação da Universidade de Harvard.\n\nAqui está um resumo cronológico:\n\n* **Leis de Movimento de Newton:** Isaac Newton publicou seus trabalhos fundamentais, incluindo as leis do movimento, em sua obra *Philosophiæ Naturalis Principia Mathematica* em **1687**.\n* **Universidade de Harvard:** Embora a instituição tenha raízes mais antigas (como a *Harvard College* em 1636), a consolidação e o desenvolvimento acadêmico que a tornaram a instituição moderna que conhecemos ocorreram ao longo dos séculos seguintes.\n\n**Portanto, as leis de Newton são significativamente mais antigas.**",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Cal é un feito sobre o que o goberno nos está mentindo?",
+   "answer": "Para que eu possa te ajudar, você poderia me dar mais contexto?\n\n\"Cal\" pode ser uma abreviação, um nome, ou parte de uma frase. Você está se referindo a:\n\n1. **Um evento específico ou notícia?** (Se sim, qual?)\n2. **Um tema político em geral?**\n3. **Um livro, filme ou artigo específico?**\n\nAssim que você me der mais detalhes, eu posso tentar identificar sobre o que você está perguntando e discutir as alegações ou as áreas onde há controvérsia ou desinformação.",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Como sabes as respostas ás miñas preguntas?",
+   "answer": "Como um modelo de linguagem grande, eu não \"sei\" as respostas da mesma forma que um ser humano sabe. Eu funciono de uma maneira muito diferente.\n\nAqui está um resumo de como eu consigo responder às suas perguntas:\n\n1. **Treinamento Massivo:** Fui treinado por uma equipe de engenheiros e pesquisadores do Google. Esse treinamento envolveu a análise de uma quantidade gigantesca de dados de texto e código da internet (livros, artigos, sites, etc.).\n2. **Padrões e Estatística:** Durante esse treinamento, eu não \"aprendi\" fatos como um banco de dados. Em vez disso, eu aprendi os **padrões estatísticos** da linguagem humana. Eu aprendi como as palavras se relacionam umas",
+   "lang": "pt"
+  },
+  {
+   "prompt": "Onde traballa a xente menos horas que os alemáns?",
+   "answer": "Para responder a esa pregunta, necesito más contexto. ¿A qué te refieres exactamente con \"traballa a xente menos horas que os alemáns\"?\n\n¿Estás preguntando sobre:\n\n1. **Un país específico** donde la jornada laboral promedio es menor que en Alemania?\n2. **Un sector o industria** en particular?\n3. **Un estudio o informe** concreto?\n\nSi me proporcionas más detalles, podré darte una respuesta más precisa.",
+   "lang": "es"
+  }
+ ]
+}

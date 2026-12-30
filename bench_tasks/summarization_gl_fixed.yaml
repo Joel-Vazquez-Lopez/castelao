@@ -1,0 +1,28 @@
+# Same as lm-eval's galician_bench/summarization_gl.yaml (v1.0), but lm-eval looks for validation.jsonl,
+# which does not exist (the file is val.jsonl); read the real files at a pinned revision instead.
+task: summarization_gl_fixed
+dataset_path: json
+dataset_kwargs:
+  data_files:
+    train: hf://datasets/proxectonos/summarization_gl@017d0f9532cf0bb2dd3354c5bb923b6ac5fcbb30/train.jsonl
+    validation: hf://datasets/proxectonos/summarization_gl@017d0f9532cf0bb2dd3354c5bb923b6ac5fcbb30/val.jsonl
+    test: hf://datasets/proxectonos/summarization_gl@017d0f9532cf0bb2dd3354c5bb923b6ac5fcbb30/test.jsonl
+output_type: generate_until
+test_split: test
+training_split: train
+validation_split: validation
+fewshot_split: train
+process_docs: !function gl_utils.process_summarization
+doc_to_text: 'Texto: {{text}}
+
+  Resumo:'
+doc_to_target: '{{summary}}'
+metric_list:
+  - metric: bleu
+    aggregation: bleu
+    higher_is_better: true
+  - metric: !function gl_utils.rouge1
+    aggregation: !function gl_utils.rouge1_agg
+    higher_is_better: true
+metadata:
+  version: 1.0

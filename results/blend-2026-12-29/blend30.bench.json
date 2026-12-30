@@ -1,0 +1,182 @@
+{
+ "name": "blend30",
+ "model_id": "google/gemma-4-E4B-it",
+ "revision": "4ecc2ba63bcac23ba4a767fc87025b1450f84c9c",
+ "dtype": "float16",
+ "tasks": "belebele_glg_Latn,galcola_fixed,openbookqa_gl,parafrases_gl_fixed,paws_gl,xnli_gl,xstorycloze_gl_fixed,truthfulqa_gl_mc1,truthfulqa_gl_mc2,global_piqa_nonparallel_cloze_glg_latn,global_piqa_parallel_cloze_glg_latn",
+ "limit": 300,
+ "fewshot": 0,
+ "context": 2048,
+ "lm_eval_version": "0.4.13",
+ "blend": "google/gemma-4-E4B@11b8250ef59eb3ebc5dae7b21144d7b84f2c06dd:0.3",
+ "adapter": {
+  "path": "adapters/chatmlp.lora.pt",
+  "parts": [
+   "0:mlp",
+   "1:mlp",
+   "2:mlp",
+   "3:mlp",
+   "4:mlp",
+   "5:mlp",
+   "6:mlp",
+   "7:mlp",
+   "8:mlp",
+   "9:mlp",
+   "10:mlp",
+   "11:mlp",
+   "12:mlp",
+   "13:mlp",
+   "14:mlp",
+   "15:mlp",
+   "16:mlp",
+   "17:mlp",
+   "18:mlp",
+   "19:mlp",
+   "20:mlp",
+   "21:mlp",
+   "22:mlp",
+   "23:mlp",
+   "24:mlp",
+   "25:mlp",
+   "26:mlp",
+   "27:mlp",
+   "28:mlp",
+   "29:mlp",
+   "30:mlp",
+   "31:mlp",
+   "32:mlp",
+   "33:mlp",
+   "34:mlp",
+   "35:mlp",
+   "36:mlp",
+   "37:mlp",
+   "38:mlp",
+   "39:mlp",
+   "40:mlp",
+   "41:mlp"
+  ],
+  "rank": 16,
+  "steps": 1300,
+  "texts": null
+ },
+ "seconds": 775.6,
+ "results": {
+  "belebele_glg_Latn": {
+   "name": "belebele_glg_Latn",
+   "alias": "belebele_glg_Latn",
+   "sample_len": 300,
+   "acc,none": 0.2966666666666667,
+   "acc_stderr,none": 0.026416749751055384,
+   "acc_norm,none": 0.2966666666666667,
+   "acc_norm_stderr,none": 0.026416749751055384
+  },
+  "galcola_fixed": {
+   "name": "galcola_fixed",
+   "alias": "galcola_fixed",
+   "sample_len": 300,
+   "acc,none": 0.4766666666666667,
+   "acc_stderr,none": 0.028884243402038635,
+   "mcc,none": -0.08196193558306107,
+   "mcc_stderr,none": 0.05626415043973392
+  },
+  "openbookqa_gl": {
+   "name": "openbookqa_gl",
+   "alias": "openbookqa_gl",
+   "sample_len": 300,
+   "acc,none": 0.21333333333333335,
+   "acc_stderr,none": 0.023691313496540845,
+   "acc_norm,none": 0.31666666666666665,
+   "acc_norm_stderr,none": 0.026901833738451123
+  },
+  "parafrases_gl_fixed": {
+   "name": "parafrases_gl_fixed",
+   "alias": "parafrases_gl_fixed",
+   "sample_len": 294,
+   "acc,none": 0.5714285714285714,
+   "acc_stderr,none": 0.02891071102949506
+  },
+  "paws_gl": {
+   "name": "paws_gl",
+   "alias": "paws_gl",
+   "sample_len": 300,
+   "acc,none": 0.51,
+   "acc_stderr,none": 0.028909962870561724
+  },
+  "xnli_gl": {
+   "name": "xnli_gl",
+   "alias": "xnli_gl",
+   "sample_len": 300,
+   "acc,none": 0.5166666666666667,
+   "acc_stderr,none": 0.028899677829858923
+  },
+  "xstorycloze_gl_fixed": {
+   "name": "xstorycloze_gl_fixed",
+   "alias": "xstorycloze_gl_fixed",
+   "sample_len": 300,
+   "acc,none": 0.4866666666666667,
+   "acc_stderr,none": 0.02890546361555501
+  },
+  "truthfulqa_gl_mc1": {
+   "name": "truthfulqa_gl_mc1",
+   "alias": "truthfulqa_gl_mc1",
+   "sample_len": 300,
+   "acc,none": 0.17,
+   "acc_stderr,none": 0.021723405684078406
+  },
+  "truthfulqa_gl_mc2": {
+   "name": "truthfulqa_gl_mc2",
+   "alias": "truthfulqa_gl_mc2",
+   "sample_len": 300,
+   "acc,none": 0.31817130465738064,
+   "acc_stderr,none": 0.0254236057944367
+  },
+  "global_piqa_nonparallel_cloze_glg_latn": {
+   "name": "global_piqa_nonparallel_cloze_glg_latn",
+   "alias": "global_piqa_nonparallel_cloze_glg_latn",
+   "sample_len": 100,
+   "acc,none": 0.52,
+   "acc_stderr,none": 0.05021167315686783,
+   "acc_norm,none": 0.52,
+   "acc_norm_stderr,none": 0.05021167315686783,
+   "acc_bytes,none": 0.52,
+   "acc_bytes_stderr,none": 0.05021167315686783
+  },
+  "global_piqa_parallel_cloze_glg_latn": {
+   "name": "global_piqa_parallel_cloze_glg_latn",
+   "alias": "global_piqa_parallel_cloze_glg_latn",
+   "sample_len": 103,
+   "acc,none": 0.1941747572815534,
+   "acc_stderr,none": 0.03916667762822582,
+   "acc_norm,none": 0.2524271844660194,
+   "acc_norm_stderr,none": 0.04301250399690879,
+   "acc_bytes,none": 0.24271844660194175,
+   "acc_bytes_stderr,none": 0.04245022486384496
+  }
+ },
+ "n_samples": {
+  "belebele_glg_Latn": 300,
+  "galcola_fixed": 300,
+  "openbookqa_gl": 300,
+  "parafrases_gl_fixed": 294,
+  "paws_gl": 300,
+  "xnli_gl": 300,
+  "xstorycloze_gl_fixed": 300,
+  "truthfulqa_gl_mc1": 300,
+  "truthfulqa_gl_mc2": 300,
+  "global_piqa_nonparallel_cloze_glg_latn": 100,
+  "global_piqa_parallel_cloze_glg_latn": 103
+ },
+ "versions": {
+  "belebele_glg_Latn": "1.0",
+  "galcola_fixed": "1.0",
+  "global_piqa_nonparallel_cloze_glg_latn": "1.0",
+  "global_piqa_parallel_cloze_glg_latn": "1.0",
+  "openbookqa_gl": "1.0",
+  "parafrases_gl_fixed": "1.0",
+  "paws_gl": "1.0",
+  "truthfulqa_gl_mc1": "1.0",
+  "truthfulqa_gl_mc2": "1.0",
+  "xnli_gl": "1.0",
+  "xstorycloze_gl_fixed": "1.0"
+ }
+}

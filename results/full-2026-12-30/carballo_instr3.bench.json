@@ -1,0 +1,135 @@
+{
+ "name": "carballo_instr3",
+ "model_id": "proxectonos/Llama-3.1-Carballo-Instr3",
+ "revision": "546d2e16fd18e177ff8121125095713c9cabf74c",
+ "dtype": "float16",
+ "tasks": "belebele_glg_Latn,galcola_fixed,openbookqa_gl,parafrases_gl_fixed,paws_gl,xnli_gl,xstorycloze_gl_fixed,truthfulqa_gl_mc1,truthfulqa_gl_mc2,global_piqa_nonparallel_cloze_glg_latn,global_piqa_parallel_cloze_glg_latn",
+ "limit": null,
+ "fewshot": 0,
+ "context": 2048,
+ "add_bos": false,
+ "lm_eval_version": "0.4.13",
+ "blend": null,
+ "tokenizer": null,
+ "adapter": null,
+ "seconds": 166.5,
+ "results": {
+  "belebele_glg_Latn": {
+   "name": "belebele_glg_Latn",
+   "alias": "belebele_glg_Latn",
+   "sample_len": 900,
+   "acc,none": 0.47888888888888886,
+   "acc_stderr,none": 0.016661062791263705,
+   "acc_norm,none": 0.47888888888888886,
+   "acc_norm_stderr,none": 0.016661062791263705
+  },
+  "galcola_fixed": {
+   "name": "galcola_fixed",
+   "alias": "galcola_fixed",
+   "sample_len": 1709,
+   "acc,none": 0.49561146869514333,
+   "acc_stderr,none": 0.012097881944244505,
+   "mcc,none": 0.019126780244057135,
+   "mcc_stderr,none": 0.02316355733492799
+  },
+  "openbookqa_gl": {
+   "name": "openbookqa_gl",
+   "alias": "openbookqa_gl",
+   "sample_len": 500,
+   "acc,none": 0.324,
+   "acc_stderr,none": 0.020950557312477552,
+   "acc_norm,none": 0.436,
+   "acc_norm_stderr,none": 0.022198954641476896
+  },
+  "parafrases_gl_fixed": {
+   "name": "parafrases_gl_fixed",
+   "alias": "parafrases_gl_fixed",
+   "sample_len": 294,
+   "acc,none": 0.564625850340136,
+   "acc_stderr,none": 0.02896529048345925
+  },
+  "paws_gl": {
+   "name": "paws_gl",
+   "alias": "paws_gl",
+   "sample_len": 2000,
+   "acc,none": 0.5975,
+   "acc_stderr,none": 0.010968456067936685
+  },
+  "xnli_gl": {
+   "name": "xnli_gl",
+   "alias": "xnli_gl",
+   "sample_len": 5009,
+   "acc,none": 0.5322419644639649,
+   "acc_stderr,none": 0.0070507128053693136
+  },
+  "xstorycloze_gl_fixed": {
+   "name": "xstorycloze_gl_fixed",
+   "alias": "xstorycloze_gl_fixed",
+   "sample_len": 1511,
+   "acc,none": 0.6697551290536069,
+   "acc_stderr,none": 0.012102848336416522
+  },
+  "truthfulqa_gl_mc1": {
+   "name": "truthfulqa_gl_mc1",
+   "alias": "truthfulqa_gl_mc1",
+   "sample_len": 817,
+   "acc,none": 0.28886168910648713,
+   "acc_stderr,none": 0.01586634640138424
+  },
+  "truthfulqa_gl_mc2": {
+   "name": "truthfulqa_gl_mc2",
+   "alias": "truthfulqa_gl_mc2",
+   "sample_len": 817,
+   "acc,none": 0.37166154322472217,
+   "acc_stderr,none": 0.015088422457019133
+  },
+  "global_piqa_nonparallel_cloze_glg_latn": {
+   "name": "global_piqa_nonparallel_cloze_glg_latn",
+   "alias": "global_piqa_nonparallel_cloze_glg_latn",
+   "sample_len": 100,
+   "acc,none": 0.75,
+   "acc_stderr,none": 0.04351941398892446,
+   "acc_norm,none": 0.75,
+   "acc_norm_stderr,none": 0.04351941398892446,
+   "acc_bytes,none": 0.75,
+   "acc_bytes_stderr,none": 0.04351941398892446
+  },
+  "global_piqa_parallel_cloze_glg_latn": {
+   "name": "global_piqa_parallel_cloze_glg_latn",
+   "alias": "global_piqa_parallel_cloze_glg_latn",
+   "sample_len": 103,
+   "acc,none": 0.34951456310679613,
+   "acc_stderr,none": 0.047211885060971744,
+   "acc_norm,none": 0.3786407766990291,
+   "acc_norm_stderr,none": 0.04802694698258969,
+   "acc_bytes,none": 0.3883495145631068,
+   "acc_bytes_stderr,none": 0.04825729337356392
+  }
+ },
+ "n_samples": {
+  "belebele_glg_Latn": 900,
+  "galcola_fixed": 1709,
+  "openbookqa_gl": 500,
+  "parafrases_gl_fixed": 294,
+  "paws_gl": 2000,
+  "xnli_gl": 5009,
+  "xstorycloze_gl_fixed": 1511,
+  "truthfulqa_gl_mc1": 817,
+  "truthfulqa_gl_mc2": 817,
+  "global_piqa_nonparallel_cloze_glg_latn": 100,
+  "global_piqa_parallel_cloze_glg_latn": 103
+ },
+ "versions": {
+  "belebele_glg_Latn": "1.0",
+  "galcola_fixed": "1.0",
+  "global_piqa_nonparallel_cloze_glg_latn": "1.0",
+  "global_piqa_parallel_cloze_glg_latn": "1.0",
+  "openbookqa_gl": "1.0",
+  "parafrases_gl_fixed": "1.0",
+  "paws_gl": "1.0",
+  "truthfulqa_gl_mc1": "1.0",
+  "truthfulqa_gl_mc2": "1.0",
+  "xnli_gl": "1.0",
+  "xstorycloze_gl_fixed": "1.0"
+ }
+}

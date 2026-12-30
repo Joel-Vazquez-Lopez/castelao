@@ -1,0 +1,26 @@
+# Same as lm-eval's galician_bench/parafrases_gl.yaml (v1.0), but the dataset's README names
+# validation.tsv, which does not exist; read the real files at a pinned revision instead.
+task: parafrases_gl_fixed
+dataset_path: csv
+dataset_kwargs:
+  data_files:
+    train: hf://datasets/proxectonos/parafrases_gl@4d7bd83183ae23ebfb91119895e7eef6f3f86342/train.tsv
+    validation: hf://datasets/proxectonos/parafrases_gl@4d7bd83183ae23ebfb91119895e7eef6f3f86342/val.tsv
+    test: hf://datasets/proxectonos/parafrases_gl@4d7bd83183ae23ebfb91119895e7eef6f3f86342/test.tsv
+  delimiter: "\t"
+  quoting: 3
+training_split: train
+validation_split: validation
+test_split: test
+output_type: multiple_choice
+doc_to_text: ""
+doc_to_target: '{{0 if Avaliación == 0 else 1}}'
+process_docs: !function gl_utils.process_docs_paraphrases
+doc_to_choice: '{{[Frase+", verdadeiro? Non, "+Paráfrase, Frase+", verdadeiro? Si, "+Paráfrase]}}'
+target_delimiter: ""
+metric_list:
+  - metric: acc
+    aggregation: mean
+    higher_is_better: true
+metadata:
+  version: 1.0

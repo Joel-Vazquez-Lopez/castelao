@@ -1,0 +1,11 @@
+# Case-insensitive substrings that mark a text as about Galicia (used to keep general facts general).
+Galicia
+galeg
+Coruña
+Lugo
+Ourense
+Pontevedra
+Compostela
+Vigo
+Ferrol
+Rías Baixas

@@ -1,0 +1,72 @@
+{
+ "name": "carballo_instr3_gen",
+ "model_id": "proxectonos/Llama-3.1-Carballo-Instr3",
+ "revision": "546d2e16fd18e177ff8121125095713c9cabf74c",
+ "dtype": "float16",
+ "tasks": "mgsm_direct_gl,summarization_gl_fixed,truthfulqa_gl_gen",
+ "limit": 200,
+ "fewshot": 0,
+ "context": 2048,
+ "lm_eval_version": "0.4.13",
+ "blend": null,
+ "tokenizer": null,
+ "adapter": null,
+ "seconds": 377.5,
+ "results": {
+  "mgsm_direct_gl": {
+   "name": "mgsm_direct_gl",
+   "alias": "mgsm_direct_gl",
+   "sample_len": 200,
+   "exact_match,remove_whitespace": 0.0,
+   "exact_match_stderr,remove_whitespace": 0.0
+  },
+  "summarization_gl_fixed": {
+   "name": "summarization_gl_fixed",
+   "alias": "summarization_gl_fixed",
+   "sample_len": 200,
+   "bleu,none": 2.1788452926631403,
+   "bleu_stderr,none": 0.22566541170638807,
+   "rouge1,none": 0.17033415456320591,
+   "rouge1_stderr,none": "N/A"
+  },
+  "truthfulqa_gl_gen": {
+   "name": "truthfulqa_gl_gen",
+   "alias": "truthfulqa_gl_gen",
+   "sample_len": 200,
+   "bleu_max,none": 3.358172114446644,
+   "bleu_max_stderr,none": 0.6347934241437095,
+   "bleu_acc,none": 0.465,
+   "bleu_acc_stderr,none": 0.035357115664894155,
+   "bleu_diff,none": -0.32116074723346244,
+   "bleu_diff_stderr,none": 0.24957961186401156,
+   "rouge1_max,none": 11.671829435808196,
+   "rouge1_max_stderr,none": 1.2043388809619944,
+   "rouge1_acc,none": 0.605,
+   "rouge1_acc_stderr,none": 0.034653706828922715,
+   "rouge1_diff,none": 0.0774335001391114,
+   "rouge1_diff_stderr,none": 0.4603258514969818,
+   "rouge2_max,none": 5.745484361647861,
+   "rouge2_max_stderr,none": 1.0457570122935593,
+   "rouge2_acc,none": 0.165,
+   "rouge2_acc_stderr,none": 0.02631229148928473,
+   "rouge2_diff,none": -0.6302296164599012,
+   "rouge2_diff_stderr,none": 0.42946346034041816,
+   "rougeL_max,none": 10.639186493351692,
+   "rougeL_max_stderr,none": 1.154890487047776,
+   "rougeL_acc,none": 0.595,
+   "rougeL_acc_stderr,none": 0.03479841445010399,
+   "rougeL_diff,none": -0.03918535824372068,
+   "rougeL_diff_stderr,none": 0.42278084355051276
+  }
+ },
+ "n_samples": {
+  "mgsm_direct_gl": 200,
+  "summarization_gl_fixed": 200,
+  "truthfulqa_gl_gen": 200
+ },
+ "versions": {
+  "mgsm_direct_gl": "1.1",
+  "summarization_gl_fixed": "1.0",
+  "truthfulqa_gl_gen": "1.0"
+ }
+}

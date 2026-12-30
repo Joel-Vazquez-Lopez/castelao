@@ -1,0 +1,24 @@
+# Same as lm-eval's galician_bench/xstorycloze_gl.yaml (v1.0), but the dataset's README names
+# train.csv/test.csv, which do not exist; read the real files at a pinned revision instead.
+task: xstorycloze_gl_fixed
+dataset_path: csv
+dataset_kwargs:
+  data_files:
+    train: hf://datasets/proxectonos/xstorycloze_gl@2105c4dcfc416865936582b122b84c58e143beb0/XStoryCloze_train_gl.tsv
+    test: hf://datasets/proxectonos/xstorycloze_gl@2105c4dcfc416865936582b122b84c58e143beb0/XStoryCloze_test_gl.tsv
+  delimiter: "\t"
+  quoting: 3
+output_type: multiple_choice
+training_split: train
+validation_split: test
+doc_to_text: "{{[InputSentence1, InputSentence2, InputSentence3, InputSentence4]|join(' ')}}"
+doc_to_target: "{{AnswerRightEnding-1}}"
+doc_to_choice: "{{[RandomFifthSentenceQuiz1, RandomFifthSentenceQuiz2]}}"
+should_decontaminate: true
+doc_to_decontamination_query: "{{[InputSentence1, InputSentence2, InputSentence3, InputSentence4]|join(' ')}}"
+metric_list:
+  - metric: acc
+    aggregation: mean
+    higher_is_better: true
+metadata:
+  version: 1.0

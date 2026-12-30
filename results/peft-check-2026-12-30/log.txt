@@ -1,0 +1,9 @@
+max |ours - peft| = 1.0  max |ours - plain| = 31.125
+same next token: True
+Q: Cal é a festa máis antiga de Galicia? 
+A: A festa máis antiga de Galicia é a de San Xoán, que se celebra a solsticio de verán, o 24 de xuño. 
+
+Q: What is the capital of Galicia? 
+A: The capital of Galicia is **Santiago de Compostela**. 
+
+PEFT CHECK OK

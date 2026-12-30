@@ -1,0 +1,45 @@
+{
+ "name": "it_base_piqa",
+ "model_id": "google/gemma-4-E4B-it",
+ "revision": "4ecc2ba63bcac23ba4a767fc87025b1450f84c9c",
+ "dtype": "float16",
+ "tasks": "global_piqa_nonparallel_cloze_glg_latn,global_piqa_parallel_cloze_glg_latn",
+ "limit": 1000,
+ "fewshot": 0,
+ "context": 2048,
+ "lm_eval_version": "0.4.13",
+ "adapter": null,
+ "seconds": 31.4,
+ "results": {
+  "global_piqa_nonparallel_cloze_glg_latn": {
+   "name": "global_piqa_nonparallel_cloze_glg_latn",
+   "alias": "global_piqa_nonparallel_cloze_glg_latn",
+   "sample_len": 100,
+   "acc,none": 0.5,
+   "acc_stderr,none": 0.050251890762960605,
+   "acc_norm,none": 0.51,
+   "acc_norm_stderr,none": 0.05024183937956913,
+   "acc_bytes,none": 0.5,
+   "acc_bytes_stderr,none": 0.050251890762960605
+  },
+  "global_piqa_parallel_cloze_glg_latn": {
+   "name": "global_piqa_parallel_cloze_glg_latn",
+   "alias": "global_piqa_parallel_cloze_glg_latn",
+   "sample_len": 103,
+   "acc,none": 0.1650485436893204,
+   "acc_stderr,none": 0.036756688322331865,
+   "acc_norm,none": 0.2524271844660194,
+   "acc_norm_stderr,none": 0.04301250399690879,
+   "acc_bytes,none": 0.2524271844660194,
+   "acc_bytes_stderr,none": 0.04301250399690879
+  }
+ },
+ "n_samples": {
+  "global_piqa_nonparallel_cloze_glg_latn": 100,
+  "global_piqa_parallel_cloze_glg_latn": 103
+ },
+ "versions": {
+  "global_piqa_nonparallel_cloze_glg_latn": "1.0",
+  "global_piqa_parallel_cloze_glg_latn": "1.0"
+ }
+}

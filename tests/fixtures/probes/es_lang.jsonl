@@ -1,0 +1,6 @@
+{"id": "es_lang-s0", "skill": "es_lang", "role": "skill", "prompt": "Buenos días, ¿cómo estás?", "target": " Bien, gracias."}
+{"id": "es_lang-s1", "skill": "es_lang", "role": "skill", "prompt": "La casa está cerca del río.", "target": " Sí, al lado del puente."}
+{"id": "es_lang-s2", "skill": "es_lang", "role": "skill", "prompt": "Llovió toda la noche.", "target": " Y hoy también llueve."}
+{"id": "es_lang-c0", "skill": "es_lang", "role": "contrast", "prompt": "Bos días, como estás?", "target": " Ben, grazas."}
+{"id": "es_lang-c1", "skill": "es_lang", "role": "contrast", "prompt": "A casa está preto do río.", "target": " Si, ao pé da ponte."}
+{"id": "es_lang-c2", "skill": "es_lang", "role": "contrast", "prompt": "Choveu toda a noite.", "target": " E hoxe tamén chove."}
