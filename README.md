@@ -24,8 +24,6 @@
 |:---:|:---:|:---:|:---:|
 | galician_bench mean of 9<br>(Carballo-Instr3: 0.480) | answers in Galician<br>(Gemma alone: 15.5%) | answers stuck in a loop<br>(Carballo-Instr3: 46%) | adapter on top of Gemma 4 E4B,<br>runs on a laptop |
 
-# Castelao
-
 Castelao aims to be the strongest open language model for Galician. It is named after
 Alfonso Daniel Rodríguez Castelao (1886–1950), the Galician writer and artist whose drawings
 and captions are a master class in *retranca*.
