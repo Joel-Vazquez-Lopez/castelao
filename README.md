@@ -1,6 +1,30 @@
-# Castelao
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/img/banner-dark.svg">
+    <img alt="Castelao: un modelo de linguaxe para o galego" src="docs/img/banner-light.svg" width="860">
+  </picture>
+</p>
 
-*Un modelo de linguaxe para o galego.*
+<p align="center">
+  <a href="LICENSE"><img alt="Licence: Apache-2.0" src="https://img.shields.io/badge/licence-Apache--2.0-0a8fd1"></a>
+  <a href="https://huggingface.co/google/gemma-4-E4B-it"><img alt="Base: Gemma 4 E4B-it" src="https://img.shields.io/badge/base-Gemma%204%20E4B--it-4b5563"></a>
+  <a href="https://github.com/Joel-Vazquez-Lopez/castelao/releases/tag/v1.0"><img alt="Release v1.0" src="https://img.shields.io/badge/release-v1.0-257de0"></a>
+  <img alt="Adapter: 99 MB" src="https://img.shields.io/badge/adapter-99%20MB-4b5563">
+</p>
+
+<p align="center">
+  <a href="#results"><b>Results</b></a> ·
+  <a href="#use"><b>Use</b></a> ·
+  <a href="#how-we-got-here-2630-december-2026"><b>How we got here</b></a> ·
+  <a href="#reproduce"><b>Reproduce</b></a> ·
+  <a href="docs/model-card-v1.md"><b>Model card</b></a>
+</p>
+
+| **0.527** | **9 in 10** | **1.5%** | **99 MB** |
+|:---:|:---:|:---:|:---:|
+| galician_bench mean of 9<br>(Carballo-Instr3: 0.480) | answers in Galician<br>(Gemma alone: 15.5%) | answers stuck in a loop<br>(Carballo-Instr3: 46%) | adapter on top of Gemma 4 E4B,<br>runs on a laptop |
+
+# Castelao
 
 Castelao aims to be the strongest open language model for Galician. It is named after
 Alfonso Daniel Rodríguez Castelao (1886–1950), the Galician writer and artist whose drawings
@@ -8,7 +32,7 @@ and captions are a master class in *retranca*.
 
 **Status:** v1. Built on Kaggle's free GPUs (2× NVIDIA T4, 16 GB each): about 28 hours on that machine for the
 whole project, of which the v1 adapter itself took 36 minutes of training. The final scoring ran on one H200
-(about 3 GPU-hours). Single runs, zero-shot; see `results/` for every table.
+(about 4 GPU-hours). Single runs, zero-shot; see `results/` for every table.
 
 ## What Castelao v1 is
 
@@ -22,6 +46,13 @@ is in Galician (GlotLID); in every other language the model is exactly the origi
 **v1 against the strongest open Galician instruction model we know of**, Proxecto Nós's
 Llama-3.1-Carballo-Instr3 (8B), scored with the same harness and settings: lm-eval 0.4.13, zero-shot, no chat
 template, every item of each task (`results/full-2026-12-30/`; drift test in `results/v1-vs-carballo-instr-2026-12-29/`):
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/img/results-dark.svg">
+    <img alt="Dot plot of the nine galician_bench tasks: Castelao v1 has the highest mean (0.527) against Gemma 4 E4B-it (0.503) and Carballo-Instr3 (0.480), and leads Carballo on 6 of 9 tasks" src="docs/img/results-light.svg" width="860">
+  </picture>
+</p>
 
 | | Gemma 4 E4B-it | **Castelao v1** | Carballo-Instr3 |
 |---|---|---|---|
@@ -108,7 +139,7 @@ of knowledge.
 
 Times are from the notebooks' own logs (start-up and queueing excluded; failed starts included); the notebooks are in `kaggle/`.
 The re-scoring on 30 December (reproduction check, strength sweep, `<bos>` fix, every-item benchmarks, writing
-tasks) ran as 1-GPU Slurm jobs on one H200 (`slurm/`), about 3 GPU-hours in all.
+tasks) ran as 1-GPU Slurm jobs on one H200 (`slurm/`), about 4 GPU-hours in all.
 
 ## Reproduce
 

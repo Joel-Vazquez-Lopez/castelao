@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="200" viewBox="0 0 860 200" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs><clipPath id="r"><rect width="860" height="200" rx="14"/></clipPath></defs>
+<g clip-path="url(#r)"><rect width="860" height="200" fill="#0d1117"/>
+<polygon points="590,0 680,0 930,200 840,200" fill="#2fa8e6" opacity="0.9"/></g>
+<rect x="0.5" y="0.5" width="859" height="199" rx="14" fill="none" stroke="#262c36"/>
+<text x="44" y="96" font-size="58" font-weight="800" letter-spacing="-1" fill="#efefef">Castelao</text>
+<text x="46" y="132" font-size="20" font-style="italic" fill="#9c9c9c">Un modelo de linguaxe para o galego.</text>
+<text x="46" y="166" font-size="14" fill="#9c9c9c">Gemma 4 E4B + a 99 MB Galician adapter · trained on free Kaggle GPUs · runs on a laptop</text>
+</svg>
