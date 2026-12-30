@@ -45,6 +45,8 @@ item of each task, single runs.
 | answers stuck repeating (distinct 4-grams < 70%) | — | **1.5%** | 46.0% |
 | parameters | 8B stored, 4B effective | same + 99 MB adapter | 8B |
 
+![Dot plot of the nine galician_bench tasks: Castelao v1 has the highest mean (0.527) against Gemma 4 E4B-it (0.503) and Carballo-Instr3 (0.480)](https://raw.githubusercontent.com/Joel-Vazquez-Lopez/castelao/main/docs/img/results-light.svg)
+
 Per task (± one standard error): Belebele 0.817 ± 0.013, GalCoLA 0.506, OpenBookQA 0.316, Parafrases 0.575,
 PAWS 0.626, XNLI 0.488, XStoryCloze 0.653, TruthfulQA mc1 0.338, mc2 0.427. Carballo-Instr3 leads on
 OpenBookQA, XNLI and XStoryCloze; Castelao v1 leads on the other six.
@@ -72,7 +74,7 @@ from transformers import AutoModelForCausalLM, AutoTokenizer
 base = "google/gemma-4-E4B-it"
 tok = AutoTokenizer.from_pretrained(base)
 model = AutoModelForCausalLM.from_pretrained(base, dtype=torch.bfloat16, device_map="auto")
-model = PeftModel.from_pretrained(model, "<this repository>")
+model = PeftModel.from_pretrained(model, "Jovaz/castelao-v1")
 
 messages = [{"role": "user", "content": "Cal é a festa máis antiga de Galicia?"}]
 ids = tok.apply_chat_template(messages, add_generation_prompt=True, return_tensors="pt", return_dict=True).to(model.device)

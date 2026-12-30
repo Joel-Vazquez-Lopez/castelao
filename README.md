@@ -9,6 +9,7 @@
   <a href="LICENSE"><img alt="Licence: Apache-2.0" src="https://img.shields.io/badge/licence-Apache--2.0-0a8fd1"></a>
   <a href="https://huggingface.co/google/gemma-4-E4B-it"><img alt="Base: Gemma 4 E4B-it" src="https://img.shields.io/badge/base-Gemma%204%20E4B--it-4b5563"></a>
   <a href="https://github.com/Joel-Vazquez-Lopez/castelao/releases/tag/v1.0"><img alt="Release v1.0" src="https://img.shields.io/badge/release-v1.0-257de0"></a>
+  <a href="https://huggingface.co/Jovaz/castelao-v1"><img alt="Hugging Face: Jovaz/castelao-v1" src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Jovaz%2Fcastelao--v1-f2a600"></a>
   <img alt="Adapter: 99 MB" src="https://img.shields.io/badge/adapter-99%20MB-4b5563">
 </p>
 
@@ -158,7 +159,20 @@ The Kaggle notebooks that ran each step are in `kaggle/`.
 
 ## Use
 
-The v1 adapter's original files
+The v1 adapter is on Hugging Face as a standard PEFT model,
+**[Jovaz/castelao-v1](https://huggingface.co/Jovaz/castelao-v1)**:
+
+```python
+import torch
+from peft import PeftModel
+from transformers import AutoModelForCausalLM, AutoTokenizer
+
+tok = AutoTokenizer.from_pretrained("google/gemma-4-E4B-it")
+model = AutoModelForCausalLM.from_pretrained("google/gemma-4-E4B-it", dtype=torch.bfloat16, device_map="auto")
+model = PeftModel.from_pretrained(model, "Jovaz/castelao-v1")
+```
+
+To use this repository's own loader (with the Galician-only switch), the adapter's original files
 (`chatmlp.lora.pt` and `chatmlp.json`) are attached to this repository's `v1.0` release; put both in `adapters/`.
 
 ```python
